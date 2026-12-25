@@ -1,76 +1,76 @@
 {
  "apps": {
   "a1_arm64": {
-   "build": 3,
-   "sha256": "0bbf274d3c81933b56d7b9f43f59f2f16365b4195b923c10b15358dca9ec9eb4",
-   "news": "Real voices for the crew, the passengers and the people by the road. Stronger engines. New people, trees and paddies. A new driver's seat with the whole steering wheel. Everybody on the footboard faces forward.",
+   "build": 4,
+   "sha256": "5dcaa57056baa191a7da5442dd07df8921e972540bb93506055985513bce6107",
+   "news": "The driver's seat really shows the steering wheel, the hands and the dashboard now. Rain, crash effects, jobs and pickups are drawn again too.",
    "parts": [
     {
-     "file": "a1_arm64_3_0.bin",
+     "file": "a1_arm64_4_0.bin",
      "size": 40000000,
-     "sha256": "ca2f21b39ec606689bc6d924543c446b90b2c3e549abcbd8dc14c45bd15e6196"
+     "sha256": "af3e207beacff066f19caea3a359aa4a4e15c435333cc4911ebd5fed3754288e"
     },
     {
-     "file": "a1_arm64_3_1.bin",
+     "file": "a1_arm64_4_1.bin",
      "size": 40000000,
      "sha256": "06dc1bd5c7951fca2a2d24127041bbc511c7a5d21d806115b263fd0b5b343cb2"
     },
     {
-     "file": "a1_arm64_3_2.bin",
+     "file": "a1_arm64_4_2.bin",
      "size": 40000000,
      "sha256": "2e97e2f665255135d6727bb9c3ae3760895681efc2196fa42bc48dc1aa7f3844"
     },
     {
-     "file": "a1_arm64_3_3.bin",
+     "file": "a1_arm64_4_3.bin",
      "size": 40000000,
      "sha256": "03b2281fa6a7aad6dba55723d78fc6620a763f499476354f990a08bf3ae80d8f"
     },
     {
-     "file": "a1_arm64_3_4.bin",
+     "file": "a1_arm64_4_4.bin",
      "size": 40000000,
-     "sha256": "8cee3a60deb4342f52ff848400894f8c197907539573807d48808a7ec46a1970"
+     "sha256": "40f224d8c9d2d14e8af2bf0ffb265f8bc187df364c8ea527633b1fcfa3789bb0"
     },
     {
-     "file": "a1_arm64_3_5.bin",
+     "file": "a1_arm64_4_5.bin",
      "size": 40000000,
-     "sha256": "118319e349bf93fd7a40875ee3449b3b355d5a5d7f0d49093ea15c448a2b17d7"
+     "sha256": "1f0fba0a628019c91a9ec37bbf4d2327ecbd061ac3f7151cb753c674cd65922b"
     },
     {
-     "file": "a1_arm64_3_6.bin",
-     "size": 5039828,
-     "sha256": "fc2bd09d2c92918a8b0802983062d613d02dce22b3d616b401ba3f7cd359b9fd"
+     "file": "a1_arm64_4_6.bin",
+     "size": 5048580,
+     "sha256": "61dbbbaebe405b6ba7e3e48c6864256fa0b923e58c00fbb6e93c0796267feb2c"
     }
    ]
   },
   "a1_x86_64": {
-   "build": 3,
-   "sha256": "bc506a3587ddd925d460c25ad335a992d4c456c35a1160c3a22bf144c8189237",
-   "news": "Real voices for the crew, the passengers and the people by the road. Stronger engines. New people, trees and paddies. A new driver's seat with the whole steering wheel. Everybody on the footboard faces forward.",
+   "build": 4,
+   "sha256": "00aa0976a3842cac8a4f4f60131778d7d3ab458c6766288d519e81e243b1187f",
+   "news": "The driver's seat really shows the steering wheel, the hands and the dashboard now. Rain, crash effects, jobs and pickups are drawn again too.",
    "parts": [
     {
-     "file": "a1_x86_64_3_0.bin",
+     "file": "a1_x86_64_4_0.bin",
      "size": 40000000,
-     "sha256": "a27b3cdcb1795c3e18a447c0fe7dc8f958695526bb1adda8ef78d851260dc656"
+     "sha256": "031495f1ae456bd1672e5a7699ed9b7fea6e480ecdfe37b0b12ce11db22c09cc"
     },
     {
-     "file": "a1_x86_64_3_1.bin",
+     "file": "a1_x86_64_4_1.bin",
      "size": 40000000,
      "sha256": "d591d7c838c027e52de7282a80b5ab0a8e20c1911d99fc6ffda91822ac9f8290"
     },
     {
-     "file": "a1_x86_64_3_2.bin",
+     "file": "a1_x86_64_4_2.bin",
      "size": 40000000,
-     "sha256": "99fbc26dcc0e05148e8e45499e6181ecb052c5fe6ce17ccecf0922ec011f4716"
+     "sha256": "1ac4d4e44f1c9f59ebe14d2f0f3f8fb14e74487b0ff86f6a5a5b28991c441ce1"
     },
     {
-     "file": "a1_x86_64_3_3.bin",
+     "file": "a1_x86_64_4_3.bin",
      "size": 40000000,
-     "sha256": "2783601059ea3f66d9c2228ad223d3767e3f14be2a2d5028e9f4f5dda35ee3d6"
+     "sha256": "227ef7c60b766a7df8c14a440ed3af8c6b283cd464cbb7fe6c7299c718b64acc"
     },
     {
-     "file": "a1_x86_64_3_4.bin",
-     "size": 9884752,
-     "sha256": "b0af4a7eba923a55371a1beb33807ffe7dc256877b28dabea4e21f37466391a4"
+     "file": "a1_x86_64_4_4.bin",
+     "size": 9893504,
+     "sha256": "05408b9de6a6604050e6b9050f9e7325e3e9e1851b7914493eb213a4ef6be871"
     }
    ]
   }
