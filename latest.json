@@ -1,1 +1,28 @@
-{"apps": {}}
+{
+ "apps": {
+  "a1_arm64": {
+   "build": 2,
+   "sha256": "f6e7eaab7031cd0469a630e2c7df6f2f299901b8ad1db8b1922c4b5ac0b17a1b",
+   "news": "Red light for the CTB and blue for the private bus on PS5 controllers. Much more vibration. The new logo. Crash sparks and smoke, brighter rain. A fix for a rare sudden stop.",
+   "parts": [
+    {
+     "file": "a1_arm64_2_0.bin",
+     "size": 1922356,
+     "sha256": "f6e7eaab7031cd0469a630e2c7df6f2f299901b8ad1db8b1922c4b5ac0b17a1b"
+    }
+   ]
+  },
+  "a1_x86_64": {
+   "build": 2,
+   "sha256": "f6e7eaab7031cd0469a630e2c7df6f2f299901b8ad1db8b1922c4b5ac0b17a1b",
+   "news": "Red light for the CTB and blue for the private bus on PS5 controllers. Much more vibration. The new logo. Crash sparks and smoke, brighter rain. A fix for a rare sudden stop.",
+   "parts": [
+    {
+     "file": "a1_x86_64_2_0.bin",
+     "size": 1922356,
+     "sha256": "f6e7eaab7031cd0469a630e2c7df6f2f299901b8ad1db8b1922c4b5ac0b17a1b"
+    }
+   ]
+  }
+ }
+}
