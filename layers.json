@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 12,
-   "news": "Sensor, thick grass, race film behind the menu",
+   "build": 13,
+   "news": "Race replays, new Mawanella street, brighter woods",
    "layers": [
     {
      "build": 9,
@@ -68,13 +68,24 @@
        "sha256": "7ea45ea1f98811e55afcc3f15139dd3542a81f4492a73672972ae5224f92d5c4"
       }
      ]
+    },
+    {
+     "build": 13,
+     "sha256": "2439fc3125effb46286b7cc20b87020ed1c6a294beb87e53e956bdbe7bae73f4",
+     "parts": [
+      {
+       "file": "layer_13_2439fc3125ef.bin",
+       "size": 38644412,
+       "sha256": "2439fc3125effb46286b7cc20b87020ed1c6a294beb87e53e956bdbe7bae73f4"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 12,
-   "news": "Sensor, thick grass, race film behind the menu",
+   "build": 13,
+   "news": "Race replays, new Mawanella street, brighter woods",
    "layers": [
     {
      "build": 9,
@@ -132,6 +143,17 @@
        "file": "layer_12_bd822c018a50.bin",
        "size": 36494288,
        "sha256": "bd822c018a5098f6e43b6dcb029989379a7dc86fe5c82350c82e285c4dec813d"
+      }
+     ]
+    },
+    {
+     "build": 13,
+     "sha256": "bd5fc62a1d691ae80e518258088dc124927178df605ce3b5920d21d22be37284",
+     "parts": [
+      {
+       "file": "layer_13_bd5fc62a1d69.bin",
+       "size": 27458460,
+       "sha256": "bd5fc62a1d691ae80e518258088dc124927178df605ce3b5920d21d22be37284"
       }
      ]
     }
