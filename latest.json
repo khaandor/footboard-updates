@@ -1,96 +1,136 @@
 {
  "apps": {
   "a1_arm64": {
-   "build": 7,
-   "sha256": "c098d222f9b03ab4be4fd46a0695af873b47a38aa0c3d1da793d50fa5a8251ea",
-   "news": "New: the road to Kandy, six painted buses to choose from, 33 more bends and a nicer town on the mountain, metal that scrapes, and a road that shows up faster at the start.",
+   "build": 8,
+   "sha256": "e4a4213b902c35bd5bf33fe666c8e709ad33c545987604a44ab081271016c39d",
+   "news": "New: the jungle road to Habarana, the real road from Ja Ela to Gampaha, every road in both directions, new cars, tuk tuks and people, vehicles you can push, weather and time of day to choose, and small downloads from now on.",
    "parts": [
     {
-     "file": "a1_arm64_7_0.bin",
+     "file": "a1_arm64_8_0.bin",
      "size": 40000000,
-     "sha256": "30714feb8e146419b38c98bba28ad6541cf797fbb032062dfa9ade2dab1ebfd8"
+     "sha256": "32cd8cf189295e6dcb34c079985b8e02a5ae26ad3918861c3c345215c9199099"
     },
     {
-     "file": "a1_arm64_7_1.bin",
+     "file": "a1_arm64_8_1.bin",
      "size": 40000000,
-     "sha256": "ebc7a853936cc9c186acca77e2d86f0ef219e8cc7a31f18111d1f60508242597"
+     "sha256": "f387d32619a7f8e39f41bd9ddc52d1ab2662d3dae6871ce2b696998926e65199"
     },
     {
-     "file": "a1_arm64_7_2.bin",
+     "file": "a1_arm64_8_2.bin",
      "size": 40000000,
-     "sha256": "95b46859a6eafa83a518850bdebf2f1f1422455dd3d0b5b0dde66d5e44da2e3d"
+     "sha256": "758e559d162d3054b855434965af354213de3234864743773cd67b367f655fd9"
     },
     {
-     "file": "a1_arm64_7_3.bin",
+     "file": "a1_arm64_8_3.bin",
      "size": 40000000,
-     "sha256": "50622b7480d9c213f26ffe60ab99d5f56955a8a9fcb3377454126e64c7171c0b"
+     "sha256": "95ce69802d875143843cb1f242800bce2ebdaf57bc2c63a456e31e6f08bb79c6"
     },
     {
-     "file": "a1_arm64_7_4.bin",
+     "file": "a1_arm64_8_4.bin",
      "size": 40000000,
-     "sha256": "e27fd44eb0e0c89aee03d0955d9c07d65bf9b17630189d4474eaa7bfcd3bbe00"
+     "sha256": "15949d56c26ea3e2e66ba24659ab7bc016fbe957087e3762a5aed961e0bd70d8"
     },
     {
-     "file": "a1_arm64_7_5.bin",
+     "file": "a1_arm64_8_5.bin",
      "size": 40000000,
-     "sha256": "1f6112ba3d1c06aeb2f833a73cc1ff8300d6d10d52686f0ce146c16f98f86f74"
+     "sha256": "319080124f7dca21cef55282dc8cdfd353f34e89f9e4dbe0d4700d25aae932df"
     },
     {
-     "file": "a1_arm64_7_6.bin",
+     "file": "a1_arm64_8_6.bin",
      "size": 40000000,
-     "sha256": "c76806fee983a0bfcad55a38c335d98b41a0fa35269c070a51e1abc144cb1d29"
+     "sha256": "752591f888a093c836262de93cd30a4b419664b7d8debf2a1acf6cd6e5c93097"
     },
     {
-     "file": "a1_arm64_7_7.bin",
+     "file": "a1_arm64_8_7.bin",
      "size": 40000000,
-     "sha256": "8f37454d8fb6bf70a92ea37679302bb948af8ded4a742679eedab74099b5537e"
+     "sha256": "9392cba9c05321e02a679143b064d4abccee3ce7501f33723002b9cd7bccdfd2"
     },
     {
-     "file": "a1_arm64_7_8.bin",
-     "size": 12123076,
-     "sha256": "6701cf6ee6afbf780deea778c1255bd8a29fea0f776d947f83304da61031e7bc"
+     "file": "a1_arm64_8_8.bin",
+     "size": 40000000,
+     "sha256": "c477e256d898ab4ac692e80299ab8738df9464517e7ad3404296a8789fb70b83"
+    },
+    {
+     "file": "a1_arm64_8_9.bin",
+     "size": 40000000,
+     "sha256": "8c493ce2ed1c5ac1dfb19a6831f6d0ec377a06048095e50addbe5ddbd9e47386"
+    },
+    {
+     "file": "a1_arm64_8_10.bin",
+     "size": 40000000,
+     "sha256": "7cc7bae06e8d6415c7e82d99d5c49b157fe82aeb4d80a7ed6ef6777cc5704f94"
+    },
+    {
+     "file": "a1_arm64_8_11.bin",
+     "size": 40000000,
+     "sha256": "4c23cac842e2b77c3a3df2c220427d4ee5d295cac703b6aff7ba97d1d736fa9c"
+    },
+    {
+     "file": "a1_arm64_8_12.bin",
+     "size": 21143216,
+     "sha256": "404987850f90e07c893937523f282e40d4a4612bfa3d094e25a8ef12e5eeeab7"
     }
    ]
   },
   "a1_x86_64": {
-   "build": 7,
-   "sha256": "27f5cd9a43441c570d8d9e2ce126273842ef88d04f71b270283f568f8aade012",
-   "news": "New: the road to Kandy, six painted buses to choose from, 33 more bends and a nicer town on the mountain, metal that scrapes, and a road that shows up faster at the start.",
+   "build": 8,
+   "sha256": "1237dc81bb8629d22ab8fc14aeec0fd7f41129f70a3e30a17bf9ab73f7ff6315",
+   "news": "New: the jungle road to Habarana, the real road from Ja Ela to Gampaha, every road in both directions, new cars, tuk tuks and people, vehicles you can push, weather and time of day to choose, and small downloads from now on.",
    "parts": [
     {
-     "file": "a1_x86_64_7_0.bin",
+     "file": "a1_x86_64_8_0.bin",
      "size": 40000000,
-     "sha256": "1a193dc86fd2424705bc7236343311b11f89d1f890342205a8a2ba3996775791"
+     "sha256": "2252be277eb9777203c3cab40ffde376aa9ca67593a6c03ad196d0bd9917bf28"
     },
     {
-     "file": "a1_x86_64_7_1.bin",
+     "file": "a1_x86_64_8_1.bin",
      "size": 40000000,
-     "sha256": "ebc7a853936cc9c186acca77e2d86f0ef219e8cc7a31f18111d1f60508242597"
+     "sha256": "f387d32619a7f8e39f41bd9ddc52d1ab2662d3dae6871ce2b696998926e65199"
     },
     {
-     "file": "a1_x86_64_7_2.bin",
+     "file": "a1_x86_64_8_2.bin",
      "size": 40000000,
-     "sha256": "14a1857a6f744b2807049f13bf76457a945763fe8fa68fd204301b23fe958471"
+     "sha256": "758e559d162d3054b855434965af354213de3234864743773cd67b367f655fd9"
     },
     {
-     "file": "a1_x86_64_7_3.bin",
+     "file": "a1_x86_64_8_3.bin",
      "size": 40000000,
-     "sha256": "0cd84cbe739fa0f02ea1ff7dacd1fef4892d0aded706e1c250588f67ee5d8b5e"
+     "sha256": "bbc99dd5dd39394d8cecbf3030e15057dc19d61c4615e4bb77fbb2a96b66fe7e"
     },
     {
-     "file": "a1_x86_64_7_4.bin",
+     "file": "a1_x86_64_8_4.bin",
      "size": 40000000,
-     "sha256": "29abac8a08278ab4a9a64656018cd2b77b589bf42db267b1330cee3dfe6d50f3"
+     "sha256": "1c6b6344d07b6b4c8b99f9c29632bc15c39a6460bad9506ce2fe1c60352f53c6"
     },
     {
-     "file": "a1_x86_64_7_5.bin",
+     "file": "a1_x86_64_8_5.bin",
      "size": 40000000,
-     "sha256": "8efb9a4b3be147b484d4a741f1cb4e2524344ae6b7752629e7197db445c03835"
+     "sha256": "db678e48ef72a3a1bf0793f8461c9db63bcce01436a8af810100f18c87ceb952"
     },
     {
-     "file": "a1_x86_64_7_6.bin",
-     "size": 13121968,
-     "sha256": "67cdcc655f796b2308e71c9a3e977fadfcbe4e0c43a63432fad6eca92e4367fa"
+     "file": "a1_x86_64_8_6.bin",
+     "size": 40000000,
+     "sha256": "b0d273a760c63123367ec230b9bf7b76791265e0bb06902f1faabcc8702e2a6c"
+    },
+    {
+     "file": "a1_x86_64_8_7.bin",
+     "size": 40000000,
+     "sha256": "4bb37273c18b540ce555d58228b233f36467daaccf18584929a8e20a447c2314"
+    },
+    {
+     "file": "a1_x86_64_8_8.bin",
+     "size": 40000000,
+     "sha256": "e1cc288bb709ef3e485aa342809716161caaccfbaacd31f1f1e91b1be146723d"
+    },
+    {
+     "file": "a1_x86_64_8_9.bin",
+     "size": 40000000,
+     "sha256": "1031aaead1a17372d6837ce67e18ef396577a31b12c0c33bfb2833fcefc5bfec"
+    },
+    {
+     "file": "a1_x86_64_8_10.bin",
+     "size": 27558720,
+     "sha256": "842a52805d78ea638d49da9fb562b8357e83fb4b272116a893b753e92b60465f"
     }
    ]
   }
