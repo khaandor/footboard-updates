@@ -1,86 +1,96 @@
 {
  "apps": {
   "a1_arm64": {
-   "build": 6,
-   "sha256": "f042daf898f2d1f3ac77f6b707d098cb16925dace752a16693f45fea6ab105cb",
-   "news": "New: the coast road to Galle, 43 new bends and new places on the road from Ja Ela to Gampaha, new trees and a waterfall in the hills, and the first new graphics.",
+   "build": 7,
+   "sha256": "c098d222f9b03ab4be4fd46a0695af873b47a38aa0c3d1da793d50fa5a8251ea",
+   "news": "New: the road to Kandy, six painted buses to choose from, 33 more bends and a nicer town on the mountain, metal that scrapes, and a road that shows up faster at the start.",
    "parts": [
     {
-     "file": "a1_arm64_6_0.bin",
+     "file": "a1_arm64_7_0.bin",
      "size": 40000000,
-     "sha256": "16937fb6c5dcb991c664c4b2d357dbcb51853fadef555779fea7350f15e40bba"
+     "sha256": "30714feb8e146419b38c98bba28ad6541cf797fbb032062dfa9ade2dab1ebfd8"
     },
     {
-     "file": "a1_arm64_6_1.bin",
+     "file": "a1_arm64_7_1.bin",
      "size": 40000000,
-     "sha256": "123441bf87d0512fd34ac61591ab21310d06038e4dc9af2ce3b930777a080353"
+     "sha256": "ebc7a853936cc9c186acca77e2d86f0ef219e8cc7a31f18111d1f60508242597"
     },
     {
-     "file": "a1_arm64_6_2.bin",
+     "file": "a1_arm64_7_2.bin",
      "size": 40000000,
-     "sha256": "fa201a46f1f01994fb1c5cc85cb2e9d39ff9679d42c4859e8f105774c0dbf0e7"
+     "sha256": "95b46859a6eafa83a518850bdebf2f1f1422455dd3d0b5b0dde66d5e44da2e3d"
     },
     {
-     "file": "a1_arm64_6_3.bin",
+     "file": "a1_arm64_7_3.bin",
      "size": 40000000,
-     "sha256": "7fe34641d48e18a3effb4f0055500760f4d9d0926712fd889198a2ba61e4d48d"
+     "sha256": "50622b7480d9c213f26ffe60ab99d5f56955a8a9fcb3377454126e64c7171c0b"
     },
     {
-     "file": "a1_arm64_6_4.bin",
+     "file": "a1_arm64_7_4.bin",
      "size": 40000000,
-     "sha256": "892a94fe65b05c8a44466588946906f16f2465d5055dfbecd8b3f003e0a6f183"
+     "sha256": "e27fd44eb0e0c89aee03d0955d9c07d65bf9b17630189d4474eaa7bfcd3bbe00"
     },
     {
-     "file": "a1_arm64_6_5.bin",
+     "file": "a1_arm64_7_5.bin",
      "size": 40000000,
-     "sha256": "9031cacc74066c39c0a980227152eaa0e47ff3d7a832ce3619cdd0c0ba0ce366"
+     "sha256": "1f6112ba3d1c06aeb2f833a73cc1ff8300d6d10d52686f0ce146c16f98f86f74"
     },
     {
-     "file": "a1_arm64_6_6.bin",
+     "file": "a1_arm64_7_6.bin",
      "size": 40000000,
-     "sha256": "cdb977713e920aa6623946eebb3a688e7c606874f2cd950d924558f18afd7c76"
+     "sha256": "c76806fee983a0bfcad55a38c335d98b41a0fa35269c070a51e1abc144cb1d29"
     },
     {
-     "file": "a1_arm64_6_7.bin",
-     "size": 23655004,
-     "sha256": "8e97e20139f58ace2d8fb9fe503f167e117c59e6c98ac8d85a14c84971519123"
+     "file": "a1_arm64_7_7.bin",
+     "size": 40000000,
+     "sha256": "8f37454d8fb6bf70a92ea37679302bb948af8ded4a742679eedab74099b5537e"
+    },
+    {
+     "file": "a1_arm64_7_8.bin",
+     "size": 12123076,
+     "sha256": "6701cf6ee6afbf780deea778c1255bd8a29fea0f776d947f83304da61031e7bc"
     }
    ]
   },
   "a1_x86_64": {
-   "build": 6,
-   "sha256": "6ec124340ce3814a29df6bb843a783a90f7b23252ef2828fa14e04eaf4c26fd9",
-   "news": "New: the coast road to Galle, 43 new bends and new places on the road from Ja Ela to Gampaha, new trees and a waterfall in the hills, and the first new graphics.",
+   "build": 7,
+   "sha256": "27f5cd9a43441c570d8d9e2ce126273842ef88d04f71b270283f568f8aade012",
+   "news": "New: the road to Kandy, six painted buses to choose from, 33 more bends and a nicer town on the mountain, metal that scrapes, and a road that shows up faster at the start.",
    "parts": [
     {
-     "file": "a1_x86_64_6_0.bin",
+     "file": "a1_x86_64_7_0.bin",
      "size": 40000000,
-     "sha256": "a586edf08e814b529c9da3f868210cc312ffe6e2b0b6b9d1232d73426a40fd45"
+     "sha256": "1a193dc86fd2424705bc7236343311b11f89d1f890342205a8a2ba3996775791"
     },
     {
-     "file": "a1_x86_64_6_1.bin",
+     "file": "a1_x86_64_7_1.bin",
      "size": 40000000,
-     "sha256": "123441bf87d0512fd34ac61591ab21310d06038e4dc9af2ce3b930777a080353"
+     "sha256": "ebc7a853936cc9c186acca77e2d86f0ef219e8cc7a31f18111d1f60508242597"
     },
     {
-     "file": "a1_x86_64_6_2.bin",
+     "file": "a1_x86_64_7_2.bin",
      "size": 40000000,
-     "sha256": "c3e66f78872e0c75143e969197e7e6579c6d13f6c1d06107a0f86698cc7bd727"
+     "sha256": "14a1857a6f744b2807049f13bf76457a945763fe8fa68fd204301b23fe958471"
     },
     {
-     "file": "a1_x86_64_6_3.bin",
+     "file": "a1_x86_64_7_3.bin",
      "size": 40000000,
-     "sha256": "cf2d31d098adaa2f8646890de1e2e716e7affb54342b463c2df253268f90b5fb"
+     "sha256": "0cd84cbe739fa0f02ea1ff7dacd1fef4892d0aded706e1c250588f67ee5d8b5e"
     },
     {
-     "file": "a1_x86_64_6_4.bin",
+     "file": "a1_x86_64_7_4.bin",
      "size": 40000000,
-     "sha256": "8b8a85c0eb16b09e34d3e70b83a959ef5a4e69c5b547d28acf5f6fa8964029f9"
+     "sha256": "29abac8a08278ab4a9a64656018cd2b77b589bf42db267b1330cee3dfe6d50f3"
     },
     {
-     "file": "a1_x86_64_6_5.bin",
-     "size": 24653896,
-     "sha256": "d5965a931d2b1dab7937d2cc11a2329d71189c8badeef1867b9bfb9db9db5d2b"
+     "file": "a1_x86_64_7_5.bin",
+     "size": 40000000,
+     "sha256": "8efb9a4b3be147b484d4a741f1cb4e2524344ae6b7752629e7197db445c03835"
+    },
+    {
+     "file": "a1_x86_64_7_6.bin",
+     "size": 13121968,
+     "sha256": "67cdcc655f796b2308e71c9a3e977fadfcbe4e0c43a63432fad6eca92e4367fa"
     }
    ]
   }
