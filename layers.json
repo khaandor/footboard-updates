@@ -1,0 +1,50 @@
+{
+ "apps": {
+  "a1_arm64": {
+   "on": 8,
+   "build": 9,
+   "news": "New: a design shows on the bus at once, potholes, tuk tuks with luggage, real people in the traffic, a tick for each person who gets on, and passengers who repeat themselves less.",
+   "layers": [
+    {
+     "build": 9,
+     "sha256": "2e56119581cef33b245e6bc50845aa840c99a45a842290ee521f2f8c96a68848",
+     "parts": [
+      {
+       "file": "layer_9_b4e5ca78de75.bin",
+       "size": 40000000,
+       "sha256": "b4e5ca78de7576b3311c55e23f56ac6abc1d6beb1c66261715fb1c118e6d4e56"
+      },
+      {
+       "file": "layer_9_26de29e01302.bin",
+       "size": 39213640,
+       "sha256": "26de29e01302b6b3e06c531b7f3361b7545c09a90ace619f765970c27cb41529"
+      }
+     ]
+    }
+   ]
+  },
+  "a1_x86_64": {
+   "on": 8,
+   "build": 9,
+   "news": "New: a design shows on the bus at once, potholes, tuk tuks with luggage, real people in the traffic, a tick for each person who gets on, and passengers who repeat themselves less.",
+   "layers": [
+    {
+     "build": 9,
+     "sha256": "82909578a50c5f9f70f7a028ef73bea7fc983034249453bbf084a7805715461b",
+     "parts": [
+      {
+       "file": "layer_9_9b4439964f5b.bin",
+       "size": 40000000,
+       "sha256": "9b4439964f5b15aa314ccd953a0c711feaee38ea48f4f09d1bde5518b1080a4a"
+      },
+      {
+       "file": "layer_9_cdfe774736b8.bin",
+       "size": 39213640,
+       "sha256": "cdfe774736b8ad3f4f0c2f7df5010e5b7cc5a8d456ed6c370d998a76677cd91a"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
