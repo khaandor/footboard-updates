@@ -1,76 +1,86 @@
 {
  "apps": {
   "a1_arm64": {
-   "build": 5,
-   "sha256": "71d45165164a150744073c3026726f9c5f4b9a0bfbed3462d8acd05a0cc7f014",
-   "news": "Both buses are equally fast now. New: the mountain road to Nuwara Eliya, the pure race, the quiet road, rush stops, the High camera and close passes that pay. Engines, brakes, crashes and money sound new, and a bus that rams another one at a stop pays dearly.",
+   "build": 6,
+   "sha256": "f042daf898f2d1f3ac77f6b707d098cb16925dace752a16693f45fea6ab105cb",
+   "news": "New: the coast road to Galle, 43 new bends and new places on the road from Ja Ela to Gampaha, new trees and a waterfall in the hills, and the first new graphics.",
    "parts": [
     {
-     "file": "a1_arm64_5_0.bin",
+     "file": "a1_arm64_6_0.bin",
      "size": 40000000,
-     "sha256": "97f1f0ce94a954088fc9348466cbdecc031ee202ed8f6bc7826f878aea020e55"
+     "sha256": "16937fb6c5dcb991c664c4b2d357dbcb51853fadef555779fea7350f15e40bba"
     },
     {
-     "file": "a1_arm64_5_1.bin",
+     "file": "a1_arm64_6_1.bin",
      "size": 40000000,
-     "sha256": "6523bcaf6642a415134a55fa297184072a78b51adc989b3f5bc2078d0d7a70ea"
+     "sha256": "123441bf87d0512fd34ac61591ab21310d06038e4dc9af2ce3b930777a080353"
     },
     {
-     "file": "a1_arm64_5_2.bin",
+     "file": "a1_arm64_6_2.bin",
      "size": 40000000,
-     "sha256": "3dcf33443cb0c1609fadd1eb0e6b476d5b52184c85af18b76a10590b7008b232"
+     "sha256": "fa201a46f1f01994fb1c5cc85cb2e9d39ff9679d42c4859e8f105774c0dbf0e7"
     },
     {
-     "file": "a1_arm64_5_3.bin",
+     "file": "a1_arm64_6_3.bin",
      "size": 40000000,
-     "sha256": "1c9a7e96beb8bfdcfcd406ce1cc41e36c174004a036fd7fdc9860a5713e18f47"
+     "sha256": "7fe34641d48e18a3effb4f0055500760f4d9d0926712fd889198a2ba61e4d48d"
     },
     {
-     "file": "a1_arm64_5_4.bin",
+     "file": "a1_arm64_6_4.bin",
      "size": 40000000,
-     "sha256": "1e63229cfc078aa1f18335cc6c4017b1c47940b1cb669286f0664b3692b1c075"
+     "sha256": "892a94fe65b05c8a44466588946906f16f2465d5055dfbecd8b3f003e0a6f183"
     },
     {
-     "file": "a1_arm64_5_5.bin",
+     "file": "a1_arm64_6_5.bin",
      "size": 40000000,
-     "sha256": "7035f4abdb21f8f567fbf647a9ec8b5dfbb1e93bcd81ed53af01984a4cf5e59c"
+     "sha256": "9031cacc74066c39c0a980227152eaa0e47ff3d7a832ce3619cdd0c0ba0ce366"
     },
     {
-     "file": "a1_arm64_5_6.bin",
-     "size": 14816820,
-     "sha256": "05be6abb16a8675486e03859b274c0630db1076de5d8dc2b2244ad2df48ceaba"
+     "file": "a1_arm64_6_6.bin",
+     "size": 40000000,
+     "sha256": "cdb977713e920aa6623946eebb3a688e7c606874f2cd950d924558f18afd7c76"
+    },
+    {
+     "file": "a1_arm64_6_7.bin",
+     "size": 23655004,
+     "sha256": "8e97e20139f58ace2d8fb9fe503f167e117c59e6c98ac8d85a14c84971519123"
     }
    ]
   },
   "a1_x86_64": {
-   "build": 5,
-   "sha256": "21abd62b90eb96d87547deec4fd2500c190afd4a1dc3fd178cdc7cb113f3f930",
-   "news": "Both buses are equally fast now. New: the mountain road to Nuwara Eliya, the pure race, the quiet road, rush stops, the High camera and close passes that pay. Engines, brakes, crashes and money sound new, and a bus that rams another one at a stop pays dearly.",
+   "build": 6,
+   "sha256": "6ec124340ce3814a29df6bb843a783a90f7b23252ef2828fa14e04eaf4c26fd9",
+   "news": "New: the coast road to Galle, 43 new bends and new places on the road from Ja Ela to Gampaha, new trees and a waterfall in the hills, and the first new graphics.",
    "parts": [
     {
-     "file": "a1_x86_64_5_0.bin",
+     "file": "a1_x86_64_6_0.bin",
      "size": 40000000,
-     "sha256": "58c2d5bddb702c67d858e462b59f6b9516002db29fe3f3c169e921b4aa0e143a"
+     "sha256": "a586edf08e814b529c9da3f868210cc312ffe6e2b0b6b9d1232d73426a40fd45"
     },
     {
-     "file": "a1_x86_64_5_1.bin",
+     "file": "a1_x86_64_6_1.bin",
      "size": 40000000,
-     "sha256": "bd08e9ab9886fe4e489fa3b6549cf68c274b2742f9c4db7ed6ad53c5f95a329e"
+     "sha256": "123441bf87d0512fd34ac61591ab21310d06038e4dc9af2ce3b930777a080353"
     },
     {
-     "file": "a1_x86_64_5_2.bin",
+     "file": "a1_x86_64_6_2.bin",
      "size": 40000000,
-     "sha256": "01868bcf283a3b88f6833f05bb9d86634cccc99252c635e254f81cc2a90485c2"
+     "sha256": "c3e66f78872e0c75143e969197e7e6579c6d13f6c1d06107a0f86698cc7bd727"
     },
     {
-     "file": "a1_x86_64_5_3.bin",
+     "file": "a1_x86_64_6_3.bin",
      "size": 40000000,
-     "sha256": "2c1a3d5ee312c73b07968addf669eee92ebbdf1491a9682f3d824ff6aa69dfd3"
+     "sha256": "cf2d31d098adaa2f8646890de1e2e716e7affb54342b463c2df253268f90b5fb"
     },
     {
-     "file": "a1_x86_64_5_4.bin",
-     "size": 19661744,
-     "sha256": "d065756431efb632f40c783d290d3c521c07d70eab818b73e2ca1af4c6b297ac"
+     "file": "a1_x86_64_6_4.bin",
+     "size": 40000000,
+     "sha256": "8b8a85c0eb16b09e34d3e70b83a959ef5a4e69c5b547d28acf5f6fa8964029f9"
+    },
+    {
+     "file": "a1_x86_64_6_5.bin",
+     "size": 24653896,
+     "sha256": "d5965a931d2b1dab7937d2cc11a2329d71189c8badeef1867b9bfb9db9db5d2b"
     }
    ]
   }
