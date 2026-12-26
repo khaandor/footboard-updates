@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 9,
-   "news": "New: a design shows on the bus at once, potholes, tuk tuks with luggage, real people in the traffic, a tick for each person who gets on, and passengers who repeat themselves less.",
+   "build": 10,
+   "news": "Far hills, better houses, real palms and a slipstream",
    "layers": [
     {
      "build": 9,
@@ -20,13 +20,39 @@
        "sha256": "26de29e01302b6b3e06c531b7f3361b7545c09a90ace619f765970c27cb41529"
       }
      ]
+    },
+    {
+     "build": 10,
+     "sha256": "3e015da005e51a5e4f85ebca8aa684f4b60d821ccf5471655d3a1e469eded625",
+     "parts": [
+      {
+       "file": "layer_10_a5784e6db26e.bin",
+       "size": 40000000,
+       "sha256": "a5784e6db26eab695be4c7c3221056fa9fb21bd61c11f67f1a6a2e43d7de96e5"
+      },
+      {
+       "file": "layer_10_3cb14cb87137.bin",
+       "size": 40000000,
+       "sha256": "3cb14cb871371557ab78575c6bda9350c2fbb94603d0ceb73b02995521a3d270"
+      },
+      {
+       "file": "layer_10_a65d452f740b.bin",
+       "size": 40000000,
+       "sha256": "a65d452f740bc654d18a87160864b794a6168ba75bd2a337cf8d47f647b6f231"
+      },
+      {
+       "file": "layer_10_4a0a3da74b5f.bin",
+       "size": 10180612,
+       "sha256": "4a0a3da74b5f41fa2e70ae10b57d7dc366e68ec09b88219c4cb3413a0fd46aa2"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 9,
-   "news": "New: a design shows on the bus at once, potholes, tuk tuks with luggage, real people in the traffic, a tick for each person who gets on, and passengers who repeat themselves less.",
+   "build": 10,
+   "news": "Far hills, better houses, real palms and a slipstream",
    "layers": [
     {
      "build": 9,
@@ -41,6 +67,27 @@
        "file": "layer_9_cdfe774736b8.bin",
        "size": 39213640,
        "sha256": "cdfe774736b8ad3f4f0c2f7df5010e5b7cc5a8d456ed6c370d998a76677cd91a"
+      }
+     ]
+    },
+    {
+     "build": 10,
+     "sha256": "a538c76d41fbf730d3523830b9954ccb39e80cebeda30d8aff2201344a6453b2",
+     "parts": [
+      {
+       "file": "layer_10_0054a99518d8.bin",
+       "size": 40000000,
+       "sha256": "0054a99518d83183ffbf97cf521c7053f1996d7fa826405f4b7e9fe8c723eb8e"
+      },
+      {
+       "file": "layer_10_68a91f02c01f.bin",
+       "size": 40000000,
+       "sha256": "68a91f02c01f4720e33ca1ba6876d447d901a290d4abf861ac8df6dbbf71fcba"
+      },
+      {
+       "file": "layer_10_91bcab6d13e9.bin",
+       "size": 2859440,
+       "sha256": "91bcab6d13e9674d013bd5855c588fce1690165f784e4afa7f1beb8b1f4b2ec8"
       }
      ]
     }
