@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 11,
-   "news": "New light, jungle road, radio buttons and falling riders",
+   "build": 12,
+   "news": "Sensor, thick grass, race film behind the menu",
    "layers": [
     {
      "build": 9,
@@ -57,13 +57,24 @@
        "sha256": "738247f7a87828a11a34c14ac045aa8245872d298c1540d31a5ec33b8b6ff1aa"
       }
      ]
+    },
+    {
+     "build": 12,
+     "sha256": "7ea45ea1f98811e55afcc3f15139dd3542a81f4492a73672972ae5224f92d5c4",
+     "parts": [
+      {
+       "file": "layer_12_7ea45ea1f988.bin",
+       "size": 36494288,
+       "sha256": "7ea45ea1f98811e55afcc3f15139dd3542a81f4492a73672972ae5224f92d5c4"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 11,
-   "news": "New light, jungle road, radio buttons and falling riders",
+   "build": 12,
+   "news": "Sensor, thick grass, race film behind the menu",
    "layers": [
     {
      "build": 9,
@@ -110,6 +121,17 @@
        "file": "layer_11_3b71b70ca1ad.bin",
        "size": 31593104,
        "sha256": "3b71b70ca1ad42f465ddc69a8f3b0f79b3674142d053c25cc427ded76b4627ac"
+      }
+     ]
+    },
+    {
+     "build": 12,
+     "sha256": "bd822c018a5098f6e43b6dcb029989379a7dc86fe5c82350c82e285c4dec813d",
+     "parts": [
+      {
+       "file": "layer_12_bd822c018a50.bin",
+       "size": 36494288,
+       "sha256": "bd822c018a5098f6e43b6dcb029989379a7dc86fe5c82350c82e285c4dec813d"
       }
      ]
     }
