@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 10,
-   "news": "Far hills, better houses, real palms and a slipstream",
+   "build": 11,
+   "news": "New light, jungle road, radio buttons and falling riders",
    "layers": [
     {
      "build": 9,
@@ -46,13 +46,24 @@
        "sha256": "4a0a3da74b5f41fa2e70ae10b57d7dc366e68ec09b88219c4cb3413a0fd46aa2"
       }
      ]
+    },
+    {
+     "build": 11,
+     "sha256": "738247f7a87828a11a34c14ac045aa8245872d298c1540d31a5ec33b8b6ff1aa",
+     "parts": [
+      {
+       "file": "layer_11_738247f7a878.bin",
+       "size": 32904208,
+       "sha256": "738247f7a87828a11a34c14ac045aa8245872d298c1540d31a5ec33b8b6ff1aa"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 10,
-   "news": "Far hills, better houses, real palms and a slipstream",
+   "build": 11,
+   "news": "New light, jungle road, radio buttons and falling riders",
    "layers": [
     {
      "build": 9,
@@ -88,6 +99,17 @@
        "file": "layer_10_91bcab6d13e9.bin",
        "size": 2859440,
        "sha256": "91bcab6d13e9674d013bd5855c588fce1690165f784e4afa7f1beb8b1f4b2ec8"
+      }
+     ]
+    },
+    {
+     "build": 11,
+     "sha256": "3b71b70ca1ad42f465ddc69a8f3b0f79b3674142d053c25cc427ded76b4627ac",
+     "parts": [
+      {
+       "file": "layer_11_3b71b70ca1ad.bin",
+       "size": 31593104,
+       "sha256": "3b71b70ca1ad42f465ddc69a8f3b0f79b3674142d053c25cc427ded76b4627ac"
       }
      ]
     }
