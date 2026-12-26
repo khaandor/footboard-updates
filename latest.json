@@ -1,76 +1,76 @@
 {
  "apps": {
   "a1_arm64": {
-   "build": 4,
-   "sha256": "5dcaa57056baa191a7da5442dd07df8921e972540bb93506055985513bce6107",
-   "news": "The driver's seat really shows the steering wheel, the hands and the dashboard now. Rain, crash effects, jobs and pickups are drawn again too.",
+   "build": 5,
+   "sha256": "71d45165164a150744073c3026726f9c5f4b9a0bfbed3462d8acd05a0cc7f014",
+   "news": "Both buses are equally fast now. New: the mountain road to Nuwara Eliya, the pure race, the quiet road, rush stops, the High camera and close passes that pay. Engines, brakes, crashes and money sound new, and a bus that rams another one at a stop pays dearly.",
    "parts": [
     {
-     "file": "a1_arm64_4_0.bin",
+     "file": "a1_arm64_5_0.bin",
      "size": 40000000,
-     "sha256": "af3e207beacff066f19caea3a359aa4a4e15c435333cc4911ebd5fed3754288e"
+     "sha256": "97f1f0ce94a954088fc9348466cbdecc031ee202ed8f6bc7826f878aea020e55"
     },
     {
-     "file": "a1_arm64_4_1.bin",
+     "file": "a1_arm64_5_1.bin",
      "size": 40000000,
-     "sha256": "06dc1bd5c7951fca2a2d24127041bbc511c7a5d21d806115b263fd0b5b343cb2"
+     "sha256": "6523bcaf6642a415134a55fa297184072a78b51adc989b3f5bc2078d0d7a70ea"
     },
     {
-     "file": "a1_arm64_4_2.bin",
+     "file": "a1_arm64_5_2.bin",
      "size": 40000000,
-     "sha256": "2e97e2f665255135d6727bb9c3ae3760895681efc2196fa42bc48dc1aa7f3844"
+     "sha256": "3dcf33443cb0c1609fadd1eb0e6b476d5b52184c85af18b76a10590b7008b232"
     },
     {
-     "file": "a1_arm64_4_3.bin",
+     "file": "a1_arm64_5_3.bin",
      "size": 40000000,
-     "sha256": "03b2281fa6a7aad6dba55723d78fc6620a763f499476354f990a08bf3ae80d8f"
+     "sha256": "1c9a7e96beb8bfdcfcd406ce1cc41e36c174004a036fd7fdc9860a5713e18f47"
     },
     {
-     "file": "a1_arm64_4_4.bin",
+     "file": "a1_arm64_5_4.bin",
      "size": 40000000,
-     "sha256": "40f224d8c9d2d14e8af2bf0ffb265f8bc187df364c8ea527633b1fcfa3789bb0"
+     "sha256": "1e63229cfc078aa1f18335cc6c4017b1c47940b1cb669286f0664b3692b1c075"
     },
     {
-     "file": "a1_arm64_4_5.bin",
+     "file": "a1_arm64_5_5.bin",
      "size": 40000000,
-     "sha256": "1f0fba0a628019c91a9ec37bbf4d2327ecbd061ac3f7151cb753c674cd65922b"
+     "sha256": "7035f4abdb21f8f567fbf647a9ec8b5dfbb1e93bcd81ed53af01984a4cf5e59c"
     },
     {
-     "file": "a1_arm64_4_6.bin",
-     "size": 5048580,
-     "sha256": "61dbbbaebe405b6ba7e3e48c6864256fa0b923e58c00fbb6e93c0796267feb2c"
+     "file": "a1_arm64_5_6.bin",
+     "size": 14816820,
+     "sha256": "05be6abb16a8675486e03859b274c0630db1076de5d8dc2b2244ad2df48ceaba"
     }
    ]
   },
   "a1_x86_64": {
-   "build": 4,
-   "sha256": "00aa0976a3842cac8a4f4f60131778d7d3ab458c6766288d519e81e243b1187f",
-   "news": "The driver's seat really shows the steering wheel, the hands and the dashboard now. Rain, crash effects, jobs and pickups are drawn again too.",
+   "build": 5,
+   "sha256": "21abd62b90eb96d87547deec4fd2500c190afd4a1dc3fd178cdc7cb113f3f930",
+   "news": "Both buses are equally fast now. New: the mountain road to Nuwara Eliya, the pure race, the quiet road, rush stops, the High camera and close passes that pay. Engines, brakes, crashes and money sound new, and a bus that rams another one at a stop pays dearly.",
    "parts": [
     {
-     "file": "a1_x86_64_4_0.bin",
+     "file": "a1_x86_64_5_0.bin",
      "size": 40000000,
-     "sha256": "031495f1ae456bd1672e5a7699ed9b7fea6e480ecdfe37b0b12ce11db22c09cc"
+     "sha256": "58c2d5bddb702c67d858e462b59f6b9516002db29fe3f3c169e921b4aa0e143a"
     },
     {
-     "file": "a1_x86_64_4_1.bin",
+     "file": "a1_x86_64_5_1.bin",
      "size": 40000000,
-     "sha256": "d591d7c838c027e52de7282a80b5ab0a8e20c1911d99fc6ffda91822ac9f8290"
+     "sha256": "bd08e9ab9886fe4e489fa3b6549cf68c274b2742f9c4db7ed6ad53c5f95a329e"
     },
     {
-     "file": "a1_x86_64_4_2.bin",
+     "file": "a1_x86_64_5_2.bin",
      "size": 40000000,
-     "sha256": "1ac4d4e44f1c9f59ebe14d2f0f3f8fb14e74487b0ff86f6a5a5b28991c441ce1"
+     "sha256": "01868bcf283a3b88f6833f05bb9d86634cccc99252c635e254f81cc2a90485c2"
     },
     {
-     "file": "a1_x86_64_4_3.bin",
+     "file": "a1_x86_64_5_3.bin",
      "size": 40000000,
-     "sha256": "227ef7c60b766a7df8c14a440ed3af8c6b283cd464cbb7fe6c7299c718b64acc"
+     "sha256": "2c1a3d5ee312c73b07968addf669eee92ebbdf1491a9682f3d824ff6aa69dfd3"
     },
     {
-     "file": "a1_x86_64_4_4.bin",
-     "size": 9893504,
-     "sha256": "05408b9de6a6604050e6b9050f9e7325e3e9e1851b7914493eb213a4ef6be871"
+     "file": "a1_x86_64_5_4.bin",
+     "size": 19661744,
+     "sha256": "d065756431efb632f40c783d290d3c521c07d70eab818b73e2ca1af4c6b297ac"
     }
    ]
   }
