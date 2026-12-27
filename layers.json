@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 13,
-   "news": "Race replays, new Mawanella street, brighter woods",
+   "build": 14,
+   "news": "Mini map, new cab decorations, Power race, better replays",
    "layers": [
     {
      "build": 9,
@@ -79,13 +79,24 @@
        "sha256": "2439fc3125effb46286b7cc20b87020ed1c6a294beb87e53e956bdbe7bae73f4"
       }
      ]
+    },
+    {
+     "build": 14,
+     "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e",
+     "parts": [
+      {
+       "file": "layer_14_394cca5ca2e3.bin",
+       "size": 8736744,
+       "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 13,
-   "news": "Race replays, new Mawanella street, brighter woods",
+   "build": 14,
+   "news": "Mini map, new cab decorations, Power race, better replays",
    "layers": [
     {
      "build": 9,
@@ -154,6 +165,17 @@
        "file": "layer_13_bd5fc62a1d69.bin",
        "size": 27458460,
        "sha256": "bd5fc62a1d691ae80e518258088dc124927178df605ce3b5920d21d22be37284"
+      }
+     ]
+    },
+    {
+     "build": 14,
+     "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e",
+     "parts": [
+      {
+       "file": "layer_14_394cca5ca2e3.bin",
+       "size": 8736744,
+       "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e"
       }
      ]
     }
