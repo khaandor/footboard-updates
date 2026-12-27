@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 17,
-   "news": "New ground and beaches, finer cars, plants and rock",
+   "build": 18,
+   "news": "Shadows that no longer grow in front of the bus, calmer glow, lit shops at night",
    "layers": [
     {
      "build": 9,
@@ -168,13 +168,24 @@
        "sha256": "dd537424c01e6b800f32af9122242412d1a0a0be4e219b598fe229ca68fe4f69"
       }
      ]
+    },
+    {
+     "build": 18,
+     "sha256": "93a813784241040027bd66f47ef75e3a7475342c4881f86fed643ac5464db71a",
+     "parts": [
+      {
+       "file": "layer_18_93a813784241.bin",
+       "size": 34208848,
+       "sha256": "93a813784241040027bd66f47ef75e3a7475342c4881f86fed643ac5464db71a"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 17,
-   "news": "New ground and beaches, finer cars, plants and rock",
+   "build": 18,
+   "news": "Shadows that no longer grow in front of the bus, calmer glow, lit shops at night",
    "layers": [
     {
      "build": 9,
@@ -332,6 +343,17 @@
        "file": "layer_17_78f8f9fea763.bin",
        "size": 302356,
        "sha256": "78f8f9fea763dda547d3ecd1a810e436581be391d55ba42c7e1eadaafb142b49"
+      }
+     ]
+    },
+    {
+     "build": 18,
+     "sha256": "99ba8a2c171e813f074f1a02239c2d6709501d263971d4300ed6e18d89a01a0b",
+     "parts": [
+      {
+       "file": "layer_18_99ba8a2c171e.bin",
+       "size": 34208848,
+       "sha256": "99ba8a2c171e813f074f1a02239c2d6709501d263971d4300ed6e18d89a01a0b"
       }
      ]
     }
