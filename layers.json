@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 18,
-   "news": "Shadows that no longer grow in front of the bus, calmer glow, lit shops at night",
+   "build": 19,
+   "news": "Leaves and dirt on the streets, richer trees and river banks, a greener Kandy hillside, new brake sounds",
    "layers": [
     {
      "build": 9,
@@ -179,13 +179,44 @@
        "sha256": "93a813784241040027bd66f47ef75e3a7475342c4881f86fed643ac5464db71a"
       }
      ]
+    },
+    {
+     "build": 19,
+     "sha256": "3fcdf4e674f6caea1379e508e68c92b488d468a67d06b557cd0f2cb7b8daaf49",
+     "parts": [
+      {
+       "file": "layer_19_aa7af1ba9c03.bin",
+       "size": 40000000,
+       "sha256": "aa7af1ba9c03ba4d0f6f587ee821c01953a2ce4b75c55f1542749faabf452e0b"
+      },
+      {
+       "file": "layer_19_ac5b0595017a.bin",
+       "size": 40000000,
+       "sha256": "ac5b0595017a96f16b2b1d2f32c85acf4ad20acfafd2de1346579fd9112ce6e3"
+      },
+      {
+       "file": "layer_19_85514e2edf77.bin",
+       "size": 40000000,
+       "sha256": "85514e2edf779614b86306866869cf02b4be7a4ba4e985681ef377cdde035666"
+      },
+      {
+       "file": "layer_19_e49a48b88ef8.bin",
+       "size": 40000000,
+       "sha256": "e49a48b88ef8ee69b26adb94826b32193fc02a494f2c3a1184cc6ba6263fbbc2"
+      },
+      {
+       "file": "layer_19_432302bde1d7.bin",
+       "size": 25975752,
+       "sha256": "432302bde1d7bb80b20844e8675f6f18e40ff7a05cd7806488dce8b2f9bd51f4"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 18,
-   "news": "Shadows that no longer grow in front of the bus, calmer glow, lit shops at night",
+   "build": 19,
+   "news": "Leaves and dirt on the streets, richer trees and river banks, a greener Kandy hillside, new brake sounds",
    "layers": [
     {
      "build": 9,
@@ -354,6 +385,37 @@
        "file": "layer_18_99ba8a2c171e.bin",
        "size": 34208848,
        "sha256": "99ba8a2c171e813f074f1a02239c2d6709501d263971d4300ed6e18d89a01a0b"
+      }
+     ]
+    },
+    {
+     "build": 19,
+     "sha256": "6886dc0230a68f99f241ac054fd7a99f63634d23d4b0da501fdd917924c505ad",
+     "parts": [
+      {
+       "file": "layer_19_4ad47eb15382.bin",
+       "size": 40000000,
+       "sha256": "4ad47eb153826405ba93851a4df1087152405b7964caee4a647cae5556e19394"
+      },
+      {
+       "file": "layer_19_ac5b0595017a.bin",
+       "size": 40000000,
+       "sha256": "ac5b0595017a96f16b2b1d2f32c85acf4ad20acfafd2de1346579fd9112ce6e3"
+      },
+      {
+       "file": "layer_19_8ecc1ae1d9fb.bin",
+       "size": 40000000,
+       "sha256": "8ecc1ae1d9fba104d3dfe92bdeccdd5c62096f9a3bb7b179d69e933094e652f3"
+      },
+      {
+       "file": "layer_19_4039190de398.bin",
+       "size": 40000000,
+       "sha256": "4039190de398f10c1a8b29389ec9dd667b97ac4ba6ff86ea1f2696679ddf91e2"
+      },
+      {
+       "file": "layer_19_37d2fc206e67.bin",
+       "size": 5263992,
+       "sha256": "37d2fc206e67c8811025f6bb149268ce2191083e919589971dbc772bd1579fbf"
       }
      ]
     }
