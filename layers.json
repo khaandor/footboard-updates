@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 16,
-   "news": "Living streets on all roads, better houses, explosions",
+   "build": 17,
+   "news": "New ground and beaches, finer cars, plants and rock",
    "layers": [
     {
      "build": 9,
@@ -122,13 +122,59 @@
        "sha256": "72d45586d65b75f86df75f552a806b4fcf5566c7c690dd7024513d8d11764f95"
       }
      ]
+    },
+    {
+     "build": 17,
+     "sha256": "05b8b7add30f50dbd5263f790e620ec84734bbbee7b6e5f5e0ffde704fe2a28d",
+     "parts": [
+      {
+       "file": "layer_17_d96a16573f06.bin",
+       "size": 40000000,
+       "sha256": "d96a16573f069070bcd2c20057fdda6385bfb29c1369aed51dc962a3bd26b6ce"
+      },
+      {
+       "file": "layer_17_580cf922c09d.bin",
+       "size": 40000000,
+       "sha256": "580cf922c09d9cbe69d15d89c46a60a9f1763c86453362fba8cffd9ce013bd5e"
+      },
+      {
+       "file": "layer_17_b98606b63151.bin",
+       "size": 40000000,
+       "sha256": "b98606b631518d3002e77ce11029aa168de4370c69f8d8f55c798ecc60e76ea9"
+      },
+      {
+       "file": "layer_17_e324812589c7.bin",
+       "size": 40000000,
+       "sha256": "e324812589c7d6ed2a100926342abf7ee3d4d6c109c04a407991c27b09847f39"
+      },
+      {
+       "file": "layer_17_e6d58824a89e.bin",
+       "size": 40000000,
+       "sha256": "e6d58824a89ea0f6c9a0e89c6f5d6dc0171923d2fdee53677a31cfba6f525846"
+      },
+      {
+       "file": "layer_17_c78fc26cb023.bin",
+       "size": 40000000,
+       "sha256": "c78fc26cb023db3ce2f6afe87e5a4ef2ebaf0282dd46e889d75bfae1cf04fed4"
+      },
+      {
+       "file": "layer_17_bc0d5d5445a3.bin",
+       "size": 40000000,
+       "sha256": "bc0d5d5445a36d38e83cfd7b7a080a2cbb3866abab22faf3944da1ad6d2a17a5"
+      },
+      {
+       "file": "layer_17_dd537424c01e.bin",
+       "size": 26169748,
+       "sha256": "dd537424c01e6b800f32af9122242412d1a0a0be4e219b598fe229ca68fe4f69"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 16,
-   "news": "Living streets on all roads, better houses, explosions",
+   "build": 17,
+   "news": "New ground and beaches, finer cars, plants and rock",
    "layers": [
     {
      "build": 9,
@@ -240,6 +286,52 @@
        "file": "layer_16_e8060d44924a.bin",
        "size": 33258728,
        "sha256": "e8060d44924ac4477c2a938df01bc290ddfe2b089125eff5a0071c34101e4967"
+      }
+     ]
+    },
+    {
+     "build": 17,
+     "sha256": "f4274466d50691665c65d535cd50a196132ed4e08a1087a22513ca48e83ecc0c",
+     "parts": [
+      {
+       "file": "layer_17_10f0b20f85cc.bin",
+       "size": 40000000,
+       "sha256": "10f0b20f85cc416b9597310f1857bd2ac0025c34cfb387dc9f39b71d28ddb1b7"
+      },
+      {
+       "file": "layer_17_26067728b8b0.bin",
+       "size": 40000000,
+       "sha256": "26067728b8b068a1aa487410c37a92af6558dedb575e88bb4071b2731ee9c7c9"
+      },
+      {
+       "file": "layer_17_205288ff8a39.bin",
+       "size": 40000000,
+       "sha256": "205288ff8a39d2ace9f983e959f2ef3c0ad8395b36588297e695d027814a2194"
+      },
+      {
+       "file": "layer_17_6da25d1b29da.bin",
+       "size": 40000000,
+       "sha256": "6da25d1b29dae2767da48332e8e31899c00ea1de5317b632797c344512efa810"
+      },
+      {
+       "file": "layer_17_bb30cca7eb13.bin",
+       "size": 40000000,
+       "sha256": "bb30cca7eb139c14790c26ae199a55e5938533e4256208189c90ffd306616260"
+      },
+      {
+       "file": "layer_17_72179407ed3e.bin",
+       "size": 40000000,
+       "sha256": "72179407ed3e6f4b014fd4a01c57785ff2fedbfcc5e8dda14b87df57d9fb5b99"
+      },
+      {
+       "file": "layer_17_5ddb0a188190.bin",
+       "size": 40000000,
+       "sha256": "5ddb0a1881903d5393d623e1ea563e37331f2461d22a53f2664fc3286c3a761c"
+      },
+      {
+       "file": "layer_17_78f8f9fea763.bin",
+       "size": 302356,
+       "sha256": "78f8f9fea763dda547d3ecd1a810e436581be391d55ba42c7e1eadaafb142b49"
       }
      ]
     }
