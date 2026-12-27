@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 20,
-   "news": "Radio stations, fairer Power race weapons, a richer Galle road, old walls with rain stains, calmer shop boards at night",
+   "build": 21,
+   "news": "Older bridges and gravel in Ja Ela, scanned stones and fort walls in Galle, fuller palms and bamboo, no white blots of the bus lamps at night",
    "layers": [
     {
      "build": 9,
@@ -231,13 +231,29 @@
        "sha256": "1f67df595c8dd7478781386ef1196e4e973d11e7b0080901bdb7dc74dddfd6a5"
       }
      ]
+    },
+    {
+     "build": 21,
+     "sha256": "998b793ae11503cd745513be5866d88feb8790782509ec92281be4258e00f60a",
+     "parts": [
+      {
+       "file": "layer_21_60fae548b3f1.bin",
+       "size": 40000000,
+       "sha256": "60fae548b3f155b49f81f82a6653c63e53f0d5a68d8a6a5e96f5717f8798015a"
+      },
+      {
+       "file": "layer_21_f32247963f95.bin",
+       "size": 5798464,
+       "sha256": "f32247963f95ef042343604ebdb1d602e6fbbbbddf5df5feff9ddd5e0e43ed6f"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 20,
-   "news": "Radio stations, fairer Power race weapons, a richer Galle road, old walls with rain stains, calmer shop boards at night",
+   "build": 21,
+   "news": "Older bridges and gravel in Ja Ela, scanned stones and fort walls in Galle, fuller palms and bamboo, no white blots of the bus lamps at night",
    "layers": [
     {
      "build": 9,
@@ -458,6 +474,17 @@
        "file": "layer_20_1f67df595c8d.bin",
        "size": 20823600,
        "sha256": "1f67df595c8dd7478781386ef1196e4e973d11e7b0080901bdb7dc74dddfd6a5"
+      }
+     ]
+    },
+    {
+     "build": 21,
+     "sha256": "61b31d342b3d42ecb0d55ab49dd17fdea93cfaffcfcaa75f6246777013076b21",
+     "parts": [
+      {
+       "file": "layer_21_61b31d342b3d.bin",
+       "size": 35136904,
+       "sha256": "61b31d342b3d42ecb0d55ab49dd17fdea93cfaffcfcaa75f6246777013076b21"
       }
      ]
     }
