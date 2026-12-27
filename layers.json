@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 15,
-   "news": "Richer Ja Ela road, living street, new nitro flames",
+   "build": 16,
+   "news": "Living streets on all roads, better houses, explosions",
    "layers": [
     {
      "build": 9,
@@ -106,13 +106,29 @@
        "sha256": "f1ce32981f759ef305887a3fd3c2ea024a2fac9ed35a8449f692fc8aba17b05b"
       }
      ]
+    },
+    {
+     "build": 16,
+     "sha256": "5aba5b6f084c3290877e40f8a8180cd9721cd08d26aef52bf764358d32162078",
+     "parts": [
+      {
+       "file": "layer_16_13a014aa490a.bin",
+       "size": 40000000,
+       "sha256": "13a014aa490ab5cd4bdb30979ab12233e19881982462eabd6c879ab52b0db2f1"
+      },
+      {
+       "file": "layer_16_72d45586d65b.bin",
+       "size": 39550572,
+       "sha256": "72d45586d65b75f86df75f552a806b4fcf5566c7c690dd7024513d8d11764f95"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 15,
-   "news": "Richer Ja Ela road, living street, new nitro flames",
+   "build": 16,
+   "news": "Living streets on all roads, better houses, explosions",
    "layers": [
     {
      "build": 9,
@@ -208,6 +224,22 @@
        "file": "layer_15_8589d35b2c18.bin",
        "size": 10428680,
        "sha256": "8589d35b2c1886aee77f99494f94bc6864c77e74b86d179691978298720c475c"
+      }
+     ]
+    },
+    {
+     "build": 16,
+     "sha256": "7853e750481aef3f9ad0da7b72634b355a3b4bd12fbc42c300f6bfd7797d56d8",
+     "parts": [
+      {
+       "file": "layer_16_61e397d6f19b.bin",
+       "size": 40000000,
+       "sha256": "61e397d6f19b932762ff2d95f665c4450c85cd60749c69295a9a354a05ecb2a6"
+      },
+      {
+       "file": "layer_16_e8060d44924a.bin",
+       "size": 33258728,
+       "sha256": "e8060d44924ac4477c2a938df01bc290ddfe2b089125eff5a0071c34101e4967"
       }
      ]
     }
