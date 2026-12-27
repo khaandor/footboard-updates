@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 14,
-   "news": "Mini map, new cab decorations, Power race, better replays",
+   "build": 15,
+   "news": "Richer Ja Ela road, living street, new nitro flames",
    "layers": [
     {
      "build": 9,
@@ -90,13 +90,29 @@
        "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e"
       }
      ]
+    },
+    {
+     "build": 15,
+     "sha256": "e8d9ffb5e4cc72659aaade6d3a36ff871fea785745a7a018a2619210ca555a42",
+     "parts": [
+      {
+       "file": "layer_15_72cbd88ce1bd.bin",
+       "size": 40000000,
+       "sha256": "72cbd88ce1bd04819031d5489e61d47bd579a5574bda7143983d91374b38d3ce"
+      },
+      {
+       "file": "layer_15_f1ce32981f75.bin",
+       "size": 32799464,
+       "sha256": "f1ce32981f759ef305887a3fd3c2ea024a2fac9ed35a8449f692fc8aba17b05b"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 14,
-   "news": "Mini map, new cab decorations, Power race, better replays",
+   "build": 15,
+   "news": "Richer Ja Ela road, living street, new nitro flames",
    "layers": [
     {
      "build": 9,
@@ -176,6 +192,22 @@
        "file": "layer_14_394cca5ca2e3.bin",
        "size": 8736744,
        "sha256": "394cca5ca2e3a55aa434e2ec44aa9b2db72573f936708876c37c0ffdba71328e"
+      }
+     ]
+    },
+    {
+     "build": 15,
+     "sha256": "e300499e04f514ac505e812ade4deadc1d590938396cb62639ec84beb66a7be1",
+     "parts": [
+      {
+       "file": "layer_15_9e9d1009cb13.bin",
+       "size": 40000000,
+       "sha256": "9e9d1009cb136ef958372723319f255d3105706a6b9a3be3f966e2ae652b8eeb"
+      },
+      {
+       "file": "layer_15_8589d35b2c18.bin",
+       "size": 10428680,
+       "sha256": "8589d35b2c1886aee77f99494f94bc6864c77e74b86d179691978298720c475c"
       }
      ]
     }
