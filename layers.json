@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 19,
-   "news": "Leaves and dirt on the streets, richer trees and river banks, a greener Kandy hillside, new brake sounds",
+   "build": 20,
+   "news": "Radio stations, fairer Power race weapons, a richer Galle road, old walls with rain stains, calmer shop boards at night",
    "layers": [
     {
      "build": 9,
@@ -210,13 +210,34 @@
        "sha256": "432302bde1d7bb80b20844e8675f6f18e40ff7a05cd7806488dce8b2f9bd51f4"
       }
      ]
+    },
+    {
+     "build": 20,
+     "sha256": "c2778bfa8555e9903e69aaeee0e410c011872b1e7d29828e8eabd1d9f80b1d1e",
+     "parts": [
+      {
+       "file": "layer_20_734048706ff7.bin",
+       "size": 40000000,
+       "sha256": "734048706ff7327e9b3421ecde09960847d9807732d70864ecfd56937fd61ae7"
+      },
+      {
+       "file": "layer_20_4236e0bd13cd.bin",
+       "size": 40000000,
+       "sha256": "4236e0bd13cdf5b07e46a3f9c40e54b7f255858b3f00575e4c227c3647433e60"
+      },
+      {
+       "file": "layer_20_1f67df595c8d.bin",
+       "size": 20823600,
+       "sha256": "1f67df595c8dd7478781386ef1196e4e973d11e7b0080901bdb7dc74dddfd6a5"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 19,
-   "news": "Leaves and dirt on the streets, richer trees and river banks, a greener Kandy hillside, new brake sounds",
+   "build": 20,
+   "news": "Radio stations, fairer Power race weapons, a richer Galle road, old walls with rain stains, calmer shop boards at night",
    "layers": [
     {
      "build": 9,
@@ -416,6 +437,27 @@
        "file": "layer_19_37d2fc206e67.bin",
        "size": 5263992,
        "sha256": "37d2fc206e67c8811025f6bb149268ce2191083e919589971dbc772bd1579fbf"
+      }
+     ]
+    },
+    {
+     "build": 20,
+     "sha256": "c2778bfa8555e9903e69aaeee0e410c011872b1e7d29828e8eabd1d9f80b1d1e",
+     "parts": [
+      {
+       "file": "layer_20_734048706ff7.bin",
+       "size": 40000000,
+       "sha256": "734048706ff7327e9b3421ecde09960847d9807732d70864ecfd56937fd61ae7"
+      },
+      {
+       "file": "layer_20_4236e0bd13cd.bin",
+       "size": 40000000,
+       "sha256": "4236e0bd13cdf5b07e46a3f9c40e54b7f255858b3f00575e4c227c3647433e60"
+      },
+      {
+       "file": "layer_20_1f67df595c8d.bin",
+       "size": 20823600,
+       "sha256": "1f67df595c8dd7478781386ef1196e4e973d11e7b0080901bdb7dc74dddfd6a5"
       }
      ]
     }
