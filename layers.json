@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 21,
-   "news": "Older bridges and gravel in Ja Ela, scanned stones and fort walls in Galle, fuller palms and bamboo, no white blots of the bus lamps at night",
+   "build": 22,
+   "news": "New light by day on all roads: warm low sun, blue sky with big clouds, far mountains",
    "layers": [
     {
      "build": 9,
@@ -247,13 +247,24 @@
        "sha256": "f32247963f95ef042343604ebdb1d602e6fbbbbddf5df5feff9ddd5e0e43ed6f"
       }
      ]
+    },
+    {
+     "build": 22,
+     "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248",
+     "parts": [
+      {
+       "file": "layer_22_8fead0f0deac.bin",
+       "size": 7794756,
+       "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 21,
-   "news": "Older bridges and gravel in Ja Ela, scanned stones and fort walls in Galle, fuller palms and bamboo, no white blots of the bus lamps at night",
+   "build": 22,
+   "news": "New light by day on all roads: warm low sun, blue sky with big clouds, far mountains",
    "layers": [
     {
      "build": 9,
@@ -485,6 +496,17 @@
        "file": "layer_21_61b31d342b3d.bin",
        "size": 35136904,
        "sha256": "61b31d342b3d42ecb0d55ab49dd17fdea93cfaffcfcaa75f6246777013076b21"
+      }
+     ]
+    },
+    {
+     "build": 22,
+     "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248",
+     "parts": [
+      {
+       "file": "layer_22_8fead0f0deac.bin",
+       "size": 7794756,
+       "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248"
       }
      ]
     }
