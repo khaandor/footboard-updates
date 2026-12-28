@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 27,
-   "news": "Faster in the mountains and in the mirrors, softer shade, the first start after an update says that it takes longer",
+   "build": 28,
+   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
    "layers": [
     {
      "build": 9,
@@ -368,13 +368,24 @@
        "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a"
       }
      ]
+    },
+    {
+     "build": 28,
+     "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a",
+     "parts": [
+      {
+       "file": "layer_28_43da1f05352b.bin",
+       "size": 21680664,
+       "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 27,
-   "news": "Faster in the mountains and in the mirrors, softer shade, the first start after an update says that it takes longer",
+   "build": 28,
+   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
    "layers": [
     {
      "build": 9,
@@ -727,6 +738,17 @@
        "file": "layer_27_af34df6c88da.bin",
        "size": 3919140,
        "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a"
+      }
+     ]
+    },
+    {
+     "build": 28,
+     "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a",
+     "parts": [
+      {
+       "file": "layer_28_43da1f05352b.bin",
+       "size": 21680664,
+       "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
       }
      ]
     }
