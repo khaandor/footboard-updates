@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 34,
-   "news": "Sunil is much harder to beat, also in the bus race, and riders ring a bell before the stop where they get off",
+   "build": 35,
+   "news": "The bus race is more fun: people who wave can bring friends or pay double, and new signs show who leads and what the next stop is worth",
    "layers": [
     {
      "build": 9,
@@ -491,13 +491,24 @@
        "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb"
       }
      ]
+    },
+    {
+     "build": 35,
+     "sha256": "82a4f8ef91f335331c7d1e933f2b090c67c2a91a9b1b15e02ebb80849f83aec5",
+     "parts": [
+      {
+       "file": "layer_35_82a4f8ef91f3.bin",
+       "size": 418132,
+       "sha256": "82a4f8ef91f335331c7d1e933f2b090c67c2a91a9b1b15e02ebb80849f83aec5"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 34,
-   "news": "Sunil is much harder to beat, also in the bus race, and riders ring a bell before the stop where they get off",
+   "build": 35,
+   "news": "The bus race is more fun: people who wave can bring friends or pay double, and new signs show who leads and what the next stop is worth",
    "layers": [
     {
      "build": 9,
@@ -968,6 +979,17 @@
        "file": "layer_34_04b34c4c51e2.bin",
        "size": 266868,
        "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb"
+      }
+     ]
+    },
+    {
+     "build": 35,
+     "sha256": "82a4f8ef91f335331c7d1e933f2b090c67c2a91a9b1b15e02ebb80849f83aec5",
+     "parts": [
+      {
+       "file": "layer_35_82a4f8ef91f3.bin",
+       "size": 418132,
+       "sha256": "82a4f8ef91f335331c7d1e933f2b090c67c2a91a9b1b15e02ebb80849f83aec5"
       }
      ]
     }
