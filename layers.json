@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 25,
-   "news": "The game looks for new versions by itself while the menu is open",
+   "build": 26,
+   "news": "Lighter houses in the mirrors, greener hills at Nuwara Eliya, painted kilometre stones, mirrors readable in rain",
    "layers": [
     {
      "build": 9,
@@ -321,13 +321,49 @@
        "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3"
       }
      ]
+    },
+    {
+     "build": 26,
+     "sha256": "a2b0ef5c9c4037f150431d721c5c5232907eaf2c5d00281ec5c2a4b9157662d3",
+     "parts": [
+      {
+       "file": "layer_26_593e1a4444a0.bin",
+       "size": 40000000,
+       "sha256": "593e1a4444a0c54ae490a561665d4365a38119252a84e8a15ecd7d0cec271732"
+      },
+      {
+       "file": "layer_26_fdfb15670c04.bin",
+       "size": 40000000,
+       "sha256": "fdfb15670c040773e1eb00e09b2b25b2861d65acb3fb35692926871bf0718cda"
+      },
+      {
+       "file": "layer_26_6bc63b05f784.bin",
+       "size": 40000000,
+       "sha256": "6bc63b05f784a9d19e2b03a02a0e474e892c9031f0b124f77b521e624d3a7c2c"
+      },
+      {
+       "file": "layer_26_8008a0a7cded.bin",
+       "size": 40000000,
+       "sha256": "8008a0a7cdedcb0dc2cf56d582a8f0e5919526dd6260cdf1a8ee8fbf463ddb0c"
+      },
+      {
+       "file": "layer_26_34e9f269d366.bin",
+       "size": 40000000,
+       "sha256": "34e9f269d366a832783bbf97cffc779da27ec90c72eef4dc240fe31948c9fdf8"
+      },
+      {
+       "file": "layer_26_cb6728d9ed7b.bin",
+       "size": 7571708,
+       "sha256": "cb6728d9ed7b42c7f692d7ed96b0cb62b5aaac02f3d7dcd2f57602fc60433bb2"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 25,
-   "news": "The game looks for new versions by itself while the menu is open",
+   "build": 26,
+   "news": "Lighter houses in the mirrors, greener hills at Nuwara Eliya, painted kilometre stones, mirrors readable in rain",
    "layers": [
     {
      "build": 9,
@@ -633,6 +669,42 @@
        "file": "layer_25_06ddd222597b.bin",
        "size": 168172,
        "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3"
+      }
+     ]
+    },
+    {
+     "build": 26,
+     "sha256": "cd5cadd9d7c8407d4fd5dee9dfb35e9d0308c9d0b3c43a6d9b0a6d2445c017d0",
+     "parts": [
+      {
+       "file": "layer_26_7e66d49431ad.bin",
+       "size": 40000000,
+       "sha256": "7e66d49431ad691201cfb9bac5c2b0598c04ab52f07d6d5122a2a8ad66428e20"
+      },
+      {
+       "file": "layer_26_fdfb15670c04.bin",
+       "size": 40000000,
+       "sha256": "fdfb15670c040773e1eb00e09b2b25b2861d65acb3fb35692926871bf0718cda"
+      },
+      {
+       "file": "layer_26_6bc63b05f784.bin",
+       "size": 40000000,
+       "sha256": "6bc63b05f784a9d19e2b03a02a0e474e892c9031f0b124f77b521e624d3a7c2c"
+      },
+      {
+       "file": "layer_26_8008a0a7cded.bin",
+       "size": 40000000,
+       "sha256": "8008a0a7cdedcb0dc2cf56d582a8f0e5919526dd6260cdf1a8ee8fbf463ddb0c"
+      },
+      {
+       "file": "layer_26_34e9f269d366.bin",
+       "size": 40000000,
+       "sha256": "34e9f269d366a832783bbf97cffc779da27ec90c72eef4dc240fe31948c9fdf8"
+      },
+      {
+       "file": "layer_26_0f41696d0e74.bin",
+       "size": 5473728,
+       "sha256": "0f41696d0e745d12b4d62da037ea437cc2bc2ecc3c355dc904499ea108298e51"
       }
      ]
     }
