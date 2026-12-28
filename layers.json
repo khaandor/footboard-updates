@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 32,
-   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
+   "build": 33,
+   "news": "New: Sunil, the hardest driver of all, and the sniper shot, a weapon you aim yourself",
    "layers": [
     {
      "build": 9,
@@ -469,13 +469,24 @@
        "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65"
       }
      ]
+    },
+    {
+     "build": 33,
+     "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca",
+     "parts": [
+      {
+       "file": "layer_33_e281dfd9e28b.bin",
+       "size": 1200332,
+       "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 32,
-   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
+   "build": 33,
+   "news": "New: Sunil, the hardest driver of all, and the sniper shot, a weapon you aim yourself",
    "layers": [
     {
      "build": 9,
@@ -924,6 +935,17 @@
        "file": "layer_32_34c510c9699a.bin",
        "size": 147680,
        "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65"
+      }
+     ]
+    },
+    {
+     "build": 33,
+     "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca",
+     "parts": [
+      {
+       "file": "layer_33_e281dfd9e28b.bin",
+       "size": 1200332,
+       "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca"
       }
      ]
     }
