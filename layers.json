@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 24,
-   "news": "Kandy town with real houses, container lorries, softer hedges in low sun, greener tea in Nuwara Eliya, calmer mountain streams",
+   "build": 25,
+   "news": "The game looks for new versions by itself while the menu is open",
    "layers": [
     {
      "build": 9,
@@ -310,13 +310,24 @@
        "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2"
       }
      ]
+    },
+    {
+     "build": 25,
+     "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3",
+     "parts": [
+      {
+       "file": "layer_25_06ddd222597b.bin",
+       "size": 168172,
+       "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 24,
-   "news": "Kandy town with real houses, container lorries, softer hedges in low sun, greener tea in Nuwara Eliya, calmer mountain streams",
+   "build": 25,
+   "news": "The game looks for new versions by itself while the menu is open",
    "layers": [
     {
      "build": 9,
@@ -611,6 +622,17 @@
        "file": "layer_24_372282b9c49e.bin",
        "size": 33860512,
        "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2"
+      }
+     ]
+    },
+    {
+     "build": 25,
+     "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3",
+     "parts": [
+      {
+       "file": "layer_25_06ddd222597b.bin",
+       "size": 168172,
+       "sha256": "06ddd222597bc25c8dc1616f0d2f8e21cfc466c7250f28437cb9bc94bf5a77c3"
       }
      ]
     }
