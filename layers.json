@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 31,
-   "news": "The homing shot follows the other bus again, mines land in the lane beside the bus that throws them, and all weapons hit harder",
+   "build": 32,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
    "layers": [
     {
      "build": 9,
@@ -412,13 +412,70 @@
        "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323"
       }
      ]
+    },
+    {
+     "build": 32,
+     "sha256": "325cd60d5e18a032743bf747ef4477770b2d4b05c370b478cada4c09c954180d",
+     "parts": [
+      {
+       "file": "layer_31_0b9e3a19914c.bin",
+       "size": 40000000,
+       "sha256": "0b9e3a19914c5984ab1b221ba32f7ce1390da18ab195981e52952f85a52a6c1d"
+      },
+      {
+       "file": "layer_31_6762f99b881f.bin",
+       "size": 40000000,
+       "sha256": "6762f99b881f5dc212642e711232303a89cab2913d8e6dfb7a476722a7849d7a"
+      },
+      {
+       "file": "layer_31_b8775231c15f.bin",
+       "size": 40000000,
+       "sha256": "b8775231c15f0a9463994cdcd1b138fce41ba91efd47901ac8c7811ed5065346"
+      },
+      {
+       "file": "layer_31_79849734aeb1.bin",
+       "size": 40000000,
+       "sha256": "79849734aeb197de40c4427f38c378bf754cb2cfd3caa4e9ad97e33bff2b1b83"
+      },
+      {
+       "file": "layer_31_5d07af43d9d5.bin",
+       "size": 40000000,
+       "sha256": "5d07af43d9d52f34be5f0e6b07460f9ac88a753345d641d880b74528c48c382d"
+      },
+      {
+       "file": "layer_31_4961f05d2c36.bin",
+       "size": 40000000,
+       "sha256": "4961f05d2c3680f174338dcb7690bd69e4dcc64e63789b4673eca62154cc80c2"
+      },
+      {
+       "file": "layer_31_0c5a8f0875cd.bin",
+       "size": 40000000,
+       "sha256": "0c5a8f0875cdd0d8079637d36889877bb2e1cb6a5c4704e078120a063fbefd32"
+      },
+      {
+       "file": "layer_31_7cf7ec9e5f46.bin",
+       "size": 13195768,
+       "sha256": "7cf7ec9e5f468cf802db023c83279a8940e46a7ec6b3f9d0da54e34cdca7f6b7"
+      }
+     ]
+    },
+    {
+     "build": 32,
+     "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65",
+     "parts": [
+      {
+       "file": "layer_32_34c510c9699a.bin",
+       "size": 147680,
+       "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 31,
-   "news": "The homing shot follows the other bus again, mines land in the lane beside the bus that throws them, and all weapons hit harder",
+   "build": 32,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
    "layers": [
     {
      "build": 9,
@@ -815,6 +872,58 @@
        "file": "layer_31_45c1611d4818.bin",
        "size": 885592,
        "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323"
+      }
+     ]
+    },
+    {
+     "build": 32,
+     "sha256": "e16e19d29840036cbc35b1cc8b91f27581b24cd911dadd5fcb6f46b782ef767a",
+     "parts": [
+      {
+       "file": "layer_31_17282ca94211.bin",
+       "size": 40000000,
+       "sha256": "17282ca94211c06d963ece137361b1ea50ff111ca1f31db74f1d8a378c1f2865"
+      },
+      {
+       "file": "layer_31_3faa262ceb3a.bin",
+       "size": 40000000,
+       "sha256": "3faa262ceb3ab950f4ae1e0527c5ac5ed7922aec4ef82f1318ce65a10afcf4da"
+      },
+      {
+       "file": "layer_31_0e58ae624da3.bin",
+       "size": 40000000,
+       "sha256": "0e58ae624da3a171744411dac5b02e2c4d10057fb27d8cdd02133f764114e40a"
+      },
+      {
+       "file": "layer_31_cab44c83232f.bin",
+       "size": 40000000,
+       "sha256": "cab44c83232fcbedb0c28c0d0d7425df32d4d73adfdc840be2a1bb86293535a3"
+      },
+      {
+       "file": "layer_31_e4d70badcc32.bin",
+       "size": 40000000,
+       "sha256": "e4d70badcc32e33f7343440e38f7136dc1be46731e706f208ae68e286ddcc84c"
+      },
+      {
+       "file": "layer_31_08677fdb8e77.bin",
+       "size": 40000000,
+       "sha256": "08677fdb8e771d496274f903ef4385a4abd60bb07713bd97c6ab6cf9a572c3b2"
+      },
+      {
+       "file": "layer_31_2a7140f397cb.bin",
+       "size": 15353384,
+       "sha256": "2a7140f397cb73d955c5176147e0af59ff8a12ef0806f72d54501152451adeff"
+      }
+     ]
+    },
+    {
+     "build": 32,
+     "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65",
+     "parts": [
+      {
+       "file": "layer_32_34c510c9699a.bin",
+       "size": 147680,
+       "sha256": "34c510c9699a30c538f944eea5ae5b1fdcf7dbcf4b96923c34f2016e992dfa65"
       }
      ]
     }
