@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 23,
-   "news": "The new Kandy and Nuwara Eliya roads, controller triggers that push back, better trees, houses and goods",
+   "build": 24,
+   "news": "Kandy town with real houses, container lorries, softer hedges in low sun, greener tea in Nuwara Eliya, calmer mountain streams",
    "layers": [
     {
      "build": 9,
@@ -299,13 +299,24 @@
        "sha256": "bb9d2405fb2d6d8fcde506051473ce97065849987345851d7ef9d55b4f8b77d1"
       }
      ]
+    },
+    {
+     "build": 24,
+     "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2",
+     "parts": [
+      {
+       "file": "layer_24_372282b9c49e.bin",
+       "size": 33860512,
+       "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 23,
-   "news": "The new Kandy and Nuwara Eliya roads, controller triggers that push back, better trees, houses and goods",
+   "build": 24,
+   "news": "Kandy town with real houses, container lorries, softer hedges in low sun, greener tea in Nuwara Eliya, calmer mountain streams",
    "layers": [
     {
      "build": 9,
@@ -589,6 +600,17 @@
        "file": "layer_23_ba5ec5b6dba7.bin",
        "size": 3895068,
        "sha256": "ba5ec5b6dba7e2292b2a50188bfdada13b87b3ec17cf13d95863fd7c68ae7a50"
+      }
+     ]
+    },
+    {
+     "build": 24,
+     "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2",
+     "parts": [
+      {
+       "file": "layer_24_372282b9c49e.bin",
+       "size": 33860512,
+       "sha256": "372282b9c49ec4b7a00564311d5dd9cf17f6ed47f3a2952620dec8af29ecd6d2"
       }
      ]
     }
