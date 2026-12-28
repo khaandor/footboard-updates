@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 29,
-   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
+   "build": 30,
+   "news": "The homing shot is now a shot you aim yourself with the right stick",
    "layers": [
     {
      "build": 9,
@@ -390,13 +390,24 @@
        "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
       }
      ]
+    },
+    {
+     "build": 30,
+     "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564",
+     "parts": [
+      {
+       "file": "layer_30_94976c159a9a.bin",
+       "size": 903888,
+       "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 29,
-   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
+   "build": 30,
+   "news": "The homing shot is now a shot you aim yourself with the right stick",
    "layers": [
     {
      "build": 9,
@@ -771,6 +782,17 @@
        "file": "layer_29_626a47b19e09.bin",
        "size": 93084,
        "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
+      }
+     ]
+    },
+    {
+     "build": 30,
+     "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564",
+     "parts": [
+      {
+       "file": "layer_30_94976c159a9a.bin",
+       "size": 903888,
+       "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564"
       }
      ]
     }
