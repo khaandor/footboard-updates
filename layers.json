@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 22,
-   "news": "New light by day on all roads: warm low sun, blue sky with big clouds, far mountains",
+   "build": 23,
+   "news": "The new Kandy and Nuwara Eliya roads, controller triggers that push back, better trees, houses and goods",
    "layers": [
     {
      "build": 9,
@@ -258,13 +258,54 @@
        "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248"
       }
      ]
+    },
+    {
+     "build": 23,
+     "sha256": "ce21c525aaecf5917b18fd5a19befd1e0027d9452628bae141a3c180022c4ed2",
+     "parts": [
+      {
+       "file": "layer_23_c3d69bb5ef6a.bin",
+       "size": 40000000,
+       "sha256": "c3d69bb5ef6a47a5a626cd13a0c1d6014d6e4ea033896407f506de9ba94ed216"
+      },
+      {
+       "file": "layer_23_ae936ad45bd3.bin",
+       "size": 40000000,
+       "sha256": "ae936ad45bd38b1b1abf352ecc8bf7f48769b217ff44f6ebb6d5bccbea43a2e9"
+      },
+      {
+       "file": "layer_23_f19308fd0c64.bin",
+       "size": 40000000,
+       "sha256": "f19308fd0c64ef5e236f5f94e083b51e71bc3d6bbc39e2c3ba1b3d49021a12b8"
+      },
+      {
+       "file": "layer_23_4371b608f80c.bin",
+       "size": 40000000,
+       "sha256": "4371b608f80c9db7cea582eb415424d524af721a78d2447ef8bfeac1ac645575"
+      },
+      {
+       "file": "layer_23_c94dfe9398ea.bin",
+       "size": 40000000,
+       "sha256": "c94dfe9398ea3233eb66d6f57e21ac66fe3f7d0e4f40e4c5ef7244a4fd1e6f71"
+      },
+      {
+       "file": "layer_23_b6fc7e78cee5.bin",
+       "size": 40000000,
+       "sha256": "b6fc7e78cee5f6df7b34b64db351120b34bcfab0cf1e8637fcb318672fc2a4fe"
+      },
+      {
+       "file": "layer_23_bb9d2405fb2d.bin",
+       "size": 37310240,
+       "sha256": "bb9d2405fb2d6d8fcde506051473ce97065849987345851d7ef9d55b4f8b77d1"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 22,
-   "news": "New light by day on all roads: warm low sun, blue sky with big clouds, far mountains",
+   "build": 23,
+   "news": "The new Kandy and Nuwara Eliya roads, controller triggers that push back, better trees, houses and goods",
    "layers": [
     {
      "build": 9,
@@ -507,6 +548,47 @@
        "file": "layer_22_8fead0f0deac.bin",
        "size": 7794756,
        "sha256": "8fead0f0deac30b209e4104925e8f013a98e29d50103399ba16efa9f26073248"
+      }
+     ]
+    },
+    {
+     "build": 23,
+     "sha256": "bf7947fec038bdb265ff3066f64d9230b4c6633ec6dd204160048ddb7e54e316",
+     "parts": [
+      {
+       "file": "layer_23_f7cd15029616.bin",
+       "size": 40000000,
+       "sha256": "f7cd15029616d80e47525a07673f867f9d9760059f5ce190d966da9b4122b3bf"
+      },
+      {
+       "file": "layer_23_ae936ad45bd3.bin",
+       "size": 40000000,
+       "sha256": "ae936ad45bd38b1b1abf352ecc8bf7f48769b217ff44f6ebb6d5bccbea43a2e9"
+      },
+      {
+       "file": "layer_23_f19308fd0c64.bin",
+       "size": 40000000,
+       "sha256": "f19308fd0c64ef5e236f5f94e083b51e71bc3d6bbc39e2c3ba1b3d49021a12b8"
+      },
+      {
+       "file": "layer_23_5daaf7d74bf6.bin",
+       "size": 40000000,
+       "sha256": "5daaf7d74bf65a30e50294642dc465a6b7a3c51fe55bb1dbdee45cec75a493a6"
+      },
+      {
+       "file": "layer_23_49eddabaaa41.bin",
+       "size": 40000000,
+       "sha256": "49eddabaaa4143aa1264e05e6809b83f3114ab5f6b8d5b9e8db0eb4fe13b7df3"
+      },
+      {
+       "file": "layer_23_7a38c2957a4e.bin",
+       "size": 40000000,
+       "sha256": "7a38c2957a4eb1092c46c0000b0d9b8e1dc991be5a6ef891237e0eb7cb3d57c8"
+      },
+      {
+       "file": "layer_23_ba5ec5b6dba7.bin",
+       "size": 3895068,
+       "sha256": "ba5ec5b6dba7e2292b2a50188bfdada13b87b3ec17cf13d95863fd7c68ae7a50"
       }
      ]
     }
