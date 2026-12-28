@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 30,
-   "news": "The homing shot is now a shot you aim yourself with the right stick",
+   "build": 31,
+   "news": "The homing shot follows the other bus again, mines land in the lane beside the bus that throws them, and all weapons hit harder",
    "layers": [
     {
      "build": 9,
@@ -401,13 +401,24 @@
        "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564"
       }
      ]
+    },
+    {
+     "build": 31,
+     "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323",
+     "parts": [
+      {
+       "file": "layer_31_45c1611d4818.bin",
+       "size": 885592,
+       "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 30,
-   "news": "The homing shot is now a shot you aim yourself with the right stick",
+   "build": 31,
+   "news": "The homing shot follows the other bus again, mines land in the lane beside the bus that throws them, and all weapons hit harder",
    "layers": [
     {
      "build": 9,
@@ -793,6 +804,17 @@
        "file": "layer_30_94976c159a9a.bin",
        "size": 903888,
        "sha256": "94976c159a9aad710dcad8fdbb029b27ab77d2acfafaca38fea764704790c564"
+      }
+     ]
+    },
+    {
+     "build": 31,
+     "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323",
+     "parts": [
+      {
+       "file": "layer_31_45c1611d4818.bin",
+       "size": 885592,
+       "sha256": "45c1611d48187df0fe59f41f0b7257907757b8bcfd45fc8ddba28ab006f56323"
       }
      ]
     }
