@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 26,
-   "news": "Lighter houses in the mirrors, greener hills at Nuwara Eliya, painted kilometre stones, mirrors readable in rain",
+   "build": 27,
+   "news": "Faster in the mountains and in the mirrors, softer shade, the first start after an update says that it takes longer",
    "layers": [
     {
      "build": 9,
@@ -357,13 +357,24 @@
        "sha256": "cb6728d9ed7b42c7f692d7ed96b0cb62b5aaac02f3d7dcd2f57602fc60433bb2"
       }
      ]
+    },
+    {
+     "build": 27,
+     "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a",
+     "parts": [
+      {
+       "file": "layer_27_af34df6c88da.bin",
+       "size": 3919140,
+       "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 26,
-   "news": "Lighter houses in the mirrors, greener hills at Nuwara Eliya, painted kilometre stones, mirrors readable in rain",
+   "build": 27,
+   "news": "Faster in the mountains and in the mirrors, softer shade, the first start after an update says that it takes longer",
    "layers": [
     {
      "build": 9,
@@ -705,6 +716,17 @@
        "file": "layer_26_0f41696d0e74.bin",
        "size": 5473728,
        "sha256": "0f41696d0e745d12b4d62da037ea437cc2bc2ecc3c355dc904499ea108298e51"
+      }
+     ]
+    },
+    {
+     "build": 27,
+     "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a",
+     "parts": [
+      {
+       "file": "layer_27_af34df6c88da.bin",
+       "size": 3919140,
+       "sha256": "af34df6c88dae7a02e21096c1e2b4251c0232d0e7143783a0aa10462ad6df48a"
       }
      ]
     }
