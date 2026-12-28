@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 28,
-   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
+   "build": 29,
+   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
    "layers": [
     {
      "build": 9,
@@ -379,13 +379,24 @@
        "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
       }
      ]
+    },
+    {
+     "build": 29,
+     "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf",
+     "parts": [
+      {
+       "file": "layer_29_626a47b19e09.bin",
+       "size": 93084,
+       "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 28,
-   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
+   "build": 29,
+   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
    "layers": [
     {
      "build": 9,
@@ -749,6 +760,17 @@
        "file": "layer_28_43da1f05352b.bin",
        "size": 21680664,
        "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
+      }
+     ]
+    },
+    {
+     "build": 29,
+     "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf",
+     "parts": [
+      {
+       "file": "layer_29_626a47b19e09.bin",
+       "size": 93084,
+       "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
       }
      ]
     }
