@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 29,
-   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
+   "build": 30,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
    "layers": [
     {
      "build": 9,
@@ -390,13 +390,59 @@
        "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
       }
      ]
+    },
+    {
+     "build": 30,
+     "sha256": "daf1c166d714ba54bfa3e0e0c83ee84c511b9d7ada02c15e46b672f3c139786d",
+     "parts": [
+      {
+       "file": "layer_30_541ed4edd166.bin",
+       "size": 40000000,
+       "sha256": "541ed4edd16603cc986e710dd7fa930cc803391f305f731196ad3b00d3f7a519"
+      },
+      {
+       "file": "layer_30_6762f99b881f.bin",
+       "size": 40000000,
+       "sha256": "6762f99b881f5dc212642e711232303a89cab2913d8e6dfb7a476722a7849d7a"
+      },
+      {
+       "file": "layer_30_b8775231c15f.bin",
+       "size": 40000000,
+       "sha256": "b8775231c15f0a9463994cdcd1b138fce41ba91efd47901ac8c7811ed5065346"
+      },
+      {
+       "file": "layer_30_79849734aeb1.bin",
+       "size": 40000000,
+       "sha256": "79849734aeb197de40c4427f38c378bf754cb2cfd3caa4e9ad97e33bff2b1b83"
+      },
+      {
+       "file": "layer_30_2c388afa0eb2.bin",
+       "size": 40000000,
+       "sha256": "2c388afa0eb2a20f2063b5432b22bee4575b67164bb13acfada05be7faf6f373"
+      },
+      {
+       "file": "layer_30_6df31cb904c1.bin",
+       "size": 40000000,
+       "sha256": "6df31cb904c1ad93ca305af21b59b5c0671f80bc88dfc1a973911f8fce02c974"
+      },
+      {
+       "file": "layer_30_ea138b4a3ae4.bin",
+       "size": 40000000,
+       "sha256": "ea138b4a3ae4d59b71995cde209157d4a557be762448267cc57e78df5d7cca95"
+      },
+      {
+       "file": "layer_30_5804d00532d7.bin",
+       "size": 13195656,
+       "sha256": "5804d00532d7c382e025c82afc2e4eb77d76ea5da90f4234e0d2d71eb11862a0"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 29,
-   "news": "All weapons in the Power race hit about a fifth harder, and mines land much closer, so you must steer away at once",
+   "build": 30,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat",
    "layers": [
     {
      "build": 9,
@@ -771,6 +817,47 @@
        "file": "layer_29_626a47b19e09.bin",
        "size": 93084,
        "sha256": "626a47b19e0974f99542ec43b3303d26322f20e6cbd2f60fe59988a518730daf"
+      }
+     ]
+    },
+    {
+     "build": 30,
+     "sha256": "97eb4f949e040c0cdb582bd774377cb9356d93174746ddc590511b6a1c7b57bb",
+     "parts": [
+      {
+       "file": "layer_30_078d33fc46aa.bin",
+       "size": 40000000,
+       "sha256": "078d33fc46aa02c10961a5dd6832e791f395ddb06cf2e9b8fc095ca0055b690d"
+      },
+      {
+       "file": "layer_30_3faa262ceb3a.bin",
+       "size": 40000000,
+       "sha256": "3faa262ceb3ab950f4ae1e0527c5ac5ed7922aec4ef82f1318ce65a10afcf4da"
+      },
+      {
+       "file": "layer_30_0e58ae624da3.bin",
+       "size": 40000000,
+       "sha256": "0e58ae624da3a171744411dac5b02e2c4d10057fb27d8cdd02133f764114e40a"
+      },
+      {
+       "file": "layer_30_cab44c83232f.bin",
+       "size": 40000000,
+       "sha256": "cab44c83232fcbedb0c28c0d0d7425df32d4d73adfdc840be2a1bb86293535a3"
+      },
+      {
+       "file": "layer_30_5a3c08d0fe1c.bin",
+       "size": 40000000,
+       "sha256": "5a3c08d0fe1c57a491956857cfdc985479c00aecb0c19bc685f4d57bab89f67c"
+      },
+      {
+       "file": "layer_30_b5e543b528ee.bin",
+       "size": 40000000,
+       "sha256": "b5e543b528eeb4e93a9e4c5cfe4a651ea9ff77c25ca7f400d67a313cb7ed13d9"
+      },
+      {
+       "file": "layer_30_f660f73a64eb.bin",
+       "size": 15353272,
+       "sha256": "f660f73a64eb84fab923b8cc9fc66e4a6caf628b2c78eea50c0e89fe17a4e529"
       }
      ]
     }
