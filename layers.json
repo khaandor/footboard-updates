@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 28,
-   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
+   "build": 29,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat.",
    "layers": [
     {
      "build": 9,
@@ -379,13 +379,59 @@
        "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
       }
      ]
+    },
+    {
+     "build": 29,
+     "sha256": "a5bd0d026624daaa168ad7ba653cbde97a455fba3e0630f5345549daad882f65",
+     "parts": [
+      {
+       "file": "layer_29_7333436d9aff.bin",
+       "size": 40000000,
+       "sha256": "7333436d9affb8a802d51b34c611e22a6306bea951e3f37220aa212f3c72dd96"
+      },
+      {
+       "file": "layer_29_6762f99b881f.bin",
+       "size": 40000000,
+       "sha256": "6762f99b881f5dc212642e711232303a89cab2913d8e6dfb7a476722a7849d7a"
+      },
+      {
+       "file": "layer_29_b8775231c15f.bin",
+       "size": 40000000,
+       "sha256": "b8775231c15f0a9463994cdcd1b138fce41ba91efd47901ac8c7811ed5065346"
+      },
+      {
+       "file": "layer_29_79849734aeb1.bin",
+       "size": 40000000,
+       "sha256": "79849734aeb197de40c4427f38c378bf754cb2cfd3caa4e9ad97e33bff2b1b83"
+      },
+      {
+       "file": "layer_29_2519581dc828.bin",
+       "size": 40000000,
+       "sha256": "2519581dc8280b7ee31f07307df90ccca67663b34f922c785840455b20cef7e3"
+      },
+      {
+       "file": "layer_29_0ebfbe14b15b.bin",
+       "size": 40000000,
+       "sha256": "0ebfbe14b15b15e96e4bd419cb126c55c7e4979ccea9c6b499682b32cc484099"
+      },
+      {
+       "file": "layer_29_6b5a591fafe2.bin",
+       "size": 40000000,
+       "sha256": "6b5a591fafe20f6f0852f6be905df6371f40f64e003f871d98e1ee44b5e87a2c"
+      },
+      {
+       "file": "layer_29_afe828b4b79b.bin",
+       "size": 13187168,
+       "sha256": "afe828b4b79b94af40afb4eb2404b2ffd1073d8e9ae8e902a51799b777257be5"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 28,
-   "news": "New temple, old arcades at Galle fort and houses at the lake, clearer shade, a bigger line on the loading page",
+   "build": 29,
+   "news": "New: a deep green jungle on the road to Habarana, a forest of old coconut palms with a river behind Mawanella, real mountains far away on every road, and no more waiting when you look from the driver's seat.",
    "layers": [
     {
      "build": 9,
@@ -749,6 +795,47 @@
        "file": "layer_28_43da1f05352b.bin",
        "size": 21680664,
        "sha256": "43da1f05352b6b6959f866e695810d46c3ff34f31fca37381f5d1f80a549356a"
+      }
+     ]
+    },
+    {
+     "build": 29,
+     "sha256": "b2378346c6ebb6b375bb8d4ef24f80070731e613e847e1f52d1b8191b9b34f9d",
+     "parts": [
+      {
+       "file": "layer_29_1da6466f734d.bin",
+       "size": 40000000,
+       "sha256": "1da6466f734da7f657c4e60b4aabb9ce5c21001a591a9a8a3a62efcd95b6387d"
+      },
+      {
+       "file": "layer_29_3faa262ceb3a.bin",
+       "size": 40000000,
+       "sha256": "3faa262ceb3ab950f4ae1e0527c5ac5ed7922aec4ef82f1318ce65a10afcf4da"
+      },
+      {
+       "file": "layer_29_0e58ae624da3.bin",
+       "size": 40000000,
+       "sha256": "0e58ae624da3a171744411dac5b02e2c4d10057fb27d8cdd02133f764114e40a"
+      },
+      {
+       "file": "layer_29_cab44c83232f.bin",
+       "size": 40000000,
+       "sha256": "cab44c83232fcbedb0c28c0d0d7425df32d4d73adfdc840be2a1bb86293535a3"
+      },
+      {
+       "file": "layer_29_d2b4a6776ffa.bin",
+       "size": 40000000,
+       "sha256": "d2b4a6776ffaa5276d744e687b528b5c6296f03530d1a34da9baadf21381a905"
+      },
+      {
+       "file": "layer_29_92c3ef134bce.bin",
+       "size": 40000000,
+       "sha256": "92c3ef134bcef1636ec37b8b448cb9dda42a8c088b35cf248453d9e28f3e26c2"
+      },
+      {
+       "file": "layer_29_a026f569144a.bin",
+       "size": 15344784,
+       "sha256": "a026f569144ac55174bca28e3ff8033e15e18cae98c2fe611f8c71c52911bfc7"
       }
      ]
     }
