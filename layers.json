@@ -2,8 +2,8 @@
  "apps": {
   "a1_arm64": {
    "on": 8,
-   "build": 33,
-   "news": "New: Sunil, the hardest driver of all, and the sniper shot, a weapon you aim yourself",
+   "build": 34,
+   "news": "Sunil is much harder to beat, also in the bus race, and riders ring a bell before the stop where they get off",
    "layers": [
     {
      "build": 9,
@@ -480,13 +480,24 @@
        "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca"
       }
      ]
+    },
+    {
+     "build": 34,
+     "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb",
+     "parts": [
+      {
+       "file": "layer_34_04b34c4c51e2.bin",
+       "size": 266868,
+       "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb"
+      }
+     ]
     }
    ]
   },
   "a1_x86_64": {
    "on": 8,
-   "build": 33,
-   "news": "New: Sunil, the hardest driver of all, and the sniper shot, a weapon you aim yourself",
+   "build": 34,
+   "news": "Sunil is much harder to beat, also in the bus race, and riders ring a bell before the stop where they get off",
    "layers": [
     {
      "build": 9,
@@ -946,6 +957,17 @@
        "file": "layer_33_e281dfd9e28b.bin",
        "size": 1200332,
        "sha256": "e281dfd9e28b1698728419242f3cc701909de039db0f0bdefab71253e0486cca"
+      }
+     ]
+    },
+    {
+     "build": 34,
+     "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb",
+     "parts": [
+      {
+       "file": "layer_34_04b34c4c51e2.bin",
+       "size": 266868,
+       "sha256": "04b34c4c51e2096bc927b7352f08fca561ea0cd224d1cbd86a0978d3075e59fb"
       }
      ]
     }
